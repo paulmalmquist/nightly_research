@@ -1,1 +1,21 @@
-# nightly_research
+# Paul’s research archive
+
+45 nightly briefs with 245 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+
+[Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
+
+## Latest nightly briefs
+
+- **2026-12-04** · [Find the deliveries a revised promise makes look on time](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
+- **2026-12-03** · [Watch the last mile of one routine request](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
+- **2026-12-02** · [Price the same basket of work twice](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
+- **2026-12-01** · [Teach Git one resolution, then reuse it](briefs/2026/Nightly-Research-Suggestions-2026-12-01.md)
+- **2026-11-30** · [Check the arithmetic behind “finish faster”](briefs/2026/Nightly-Research-Suggestions-2026-11-30.md)
+
+## Research reports
+
+- [Relativity_Research_Report.docx](reports/Relativity_Research_Report.docx)
+
+## Adding a brief
+
+Keep the dated Markdown file in `briefs/YYYY/` for nightly research or `scout/YYYY/` for the original App Scout series. Run `python3 scripts/index.py` from the repository root, then commit the new brief and refreshed indexes.
