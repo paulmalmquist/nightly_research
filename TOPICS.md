@@ -5,16 +5,17 @@
 Each link opens the original brief. The number identifies the idea within it.
 
 - [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (32)
-- [Analytics and visualization](#analytics-and-visualization) (27)
+- [Analytics and visualization](#analytics-and-visualization) (28)
 - [Applied ML and statistics](#applied-ml-and-statistics) (10)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (26)
-- [Data engineering and architecture](#data-engineering-and-architecture) (30)
+- [Data engineering and architecture](#data-engineering-and-architecture) (31)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (22)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (19)
 - [Manufacturing and quality](#manufacturing-and-quality) (28)
+- [Other research](#other-research) (1)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (19)
-- [Platform reliability and access](#platform-reliability-and-access) (13)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
+- [Platform reliability and access](#platform-reliability-and-access) (14)
 - [Technical leadership and learning](#technical-leadership-and-learning) (19)
 
 ## Aerospace, telemetry and test
@@ -54,6 +55,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-05 · #2 · [Find Power BI reports that still depend on Q&A](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-04 · #4 · [Keep “unknown station” separate from “all stations”](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-03 · #5 · [Keep a formatted Power BI measure usable in a chart](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-12-01 · #3 · [Keep a weekly percentile from becoming an average of daily percentiles](briefs/2026/Nightly-Research-Suggestions-2026-12-01.md)
@@ -126,6 +128,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-05 · #4 · [Test whether dbt can expose the missing edge without exposing the model](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-03 · #2 · [See whether BigQuery can improve a query you already write](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-12-02 · #3 · [Give a spreadsheet import two copies of the same date](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 - 2026-12-02 · #4 · [Let the database arbitrate a double booking](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
@@ -235,6 +238,10 @@ Each link opens the original brief. The number identifies the idea within it.
 - 2026-10-15 · #3 · [Check measurement noise before interpreting an anomaly](briefs/2026/Nightly-Research-Suggestions-2026-10-15.md)
 - 2026-10-13 · #1 · [Trace one supplier lot end to end](briefs/2026/Nightly-Research-Suggestions-2026-10-13.md)
 
+## Other research
+
+- 2026-12-05 · #5 · [Borrow NASA’s language for one external data handoff](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
+
 ## Paul OS App Scout
 
 - 2026-10-12 · [Swarm Entity Resolution Desk](scout/2026/PaulOS-Podcast-App-2026-10-12-paulos-swarm-entity-resolution-desk.md)
@@ -257,6 +264,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-05 · #3 · [Look for one supplier shared by multiple critical paths](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-04 · #1 · [Find the deliveries a revised promise makes look on time](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-02 · #1 · [Price the same basket of work twice](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 - 2026-11-30 · #1 · [Check the arithmetic behind “finish faster”](briefs/2026/Nightly-Research-Suggestions-2026-11-30.md)
@@ -279,6 +287,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Platform reliability and access
 
+- 2026-12-05 · #1 · [Check whether OpenMetadata’s maintenance release applies](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-11-29 · #5 · [Investigate a simpler static frontend package](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
 - 2026-11-27 · #4 · [Put a limit on migration lock waits](briefs/2026/Nightly-Research-Suggestions-2026-11-27.md)
 - 2026-11-25 · #3 · [Show what “permission changed” means in time](briefs/2026/Nightly-Research-Suggestions-2026-11-25.md)
