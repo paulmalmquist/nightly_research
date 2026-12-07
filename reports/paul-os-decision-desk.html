@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Decision desk – Paper Kite Studio</title><style>body{margin:0;padding:clamp(8px,3vw,40px);font-family:Arial,sans-serif;color-scheme:light dark;background:Canvas}#studio-decision-desk{max-width:1080px;margin:auto}</style></head><body><div id="studio-decision-desk">
+<style>
+#studio-decision-desk{--paper:light-dark(#fafaf7,#171c24);--white:light-dark(#fff,#1d2430);--ink:light-dark(#162430,#f0f3f4);--muted-ink:light-dark(#52616a,#adb8bf);--rule:light-dark(#dce0dd,#384350);--blue:light-dark(#195965,#9ddccb);--soft:light-dark(#e5f2ed,#173c39);--map:#152a35;--map-muted:#adbfca;--map-line:#374c57;--map-text:#f3f8f6;--plan:#71d7b6;--do:#80b8ff;--review:#ffd185;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Consolas,monospace;color-scheme:light dark;color:var(--ink);background:var(--paper);font:14px/1.45 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em;border:1px solid var(--rule);border-radius:15px;overflow:hidden;text-align:left;container-type:inline-size}
+#studio-decision-desk *{box-sizing:border-box}
+#studio-decision-desk button{font:inherit;color:inherit;cursor:pointer}
+#studio-decision-desk button:focus-visible,#studio-decision-desk select:focus-visible,#studio-decision-desk summary:focus-visible{outline:3px solid #df9942;outline-offset:1px;z-index:1}
+#studio-decision-desk .shell{display:flex;align-items:center;flex-wrap:wrap;gap:19px;padding:14px 24px;border-bottom:1px solid var(--rule);background:var(--white)}
+#studio-decision-desk .brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+#studio-decision-desk .wordmark{font-size:18px;font-weight:750;letter-spacing:-1.1px}
+#studio-decision-desk .slash{color:var(--rule);font-size:21px;font-weight:400}
+#studio-decision-desk .systemname{font:12px var(--mono);color:var(--muted-ink)}
+#studio-decision-desk .nav{display:flex;gap:3px;align-items:center}
+#studio-decision-desk .nav button{padding:6px 11px;border:0;border-radius:6px;background:transparent;color:var(--muted-ink);font-size:13px;font-weight:600}
+#studio-decision-desk .nav button[aria-pressed=true]{background:var(--soft);color:var(--blue)}
+#studio-decision-desk .mode{margin-left:auto;color:var(--muted-ink);font:11px var(--mono);letter-spacing:.02em;white-space:nowrap}
+#studio-decision-desk .inside{padding:26px 24px 17px}
+#studio-decision-desk h1,#studio-decision-desk h2,#studio-decision-desk h3,#studio-decision-desk p{margin:0;color:inherit}
+#studio-decision-desk h1{font-size:clamp(32px,4.7cqw,50px);line-height:1.04;letter-spacing:-.055em;font-weight:620}
+#studio-decision-desk .hero{margin:0 0 23px}
+#studio-decision-desk .hero p{margin-top:8px;font-size:15px;color:var(--muted-ink)}
+#studio-decision-desk .hero strong{font-weight:650;color:var(--ink)}
+#studio-decision-desk .layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(230px,1fr);gap:15px;align-items:stretch}
+#studio-decision-desk .plot{color:var(--map-text);background:var(--map);border-radius:12px;padding:20px 19px 15px;min-width:0}
+#studio-decision-desk .plothead{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:3px 10px;margin-bottom:15px}
+#studio-decision-desk h2{font-size:20px;font-weight:600;letter-spacing:-.039em;line-height:1.22}
+#studio-decision-desk .unit{font:10.5px var(--mono);color:var(--map-muted);white-space:nowrap}
+#studio-decision-desk .matrow{display:grid;grid-template-columns:minmax(92px,1.45fr) repeat(3,minmax(0,1fr)) 30px;align-items:stretch;border-bottom:1px solid var(--map-line);min-height:43px}
+#studio-decision-desk .matrow.labels{border-bottom:1px solid #657b84;min-height:30px;align-items:center}
+#studio-decision-desk .colname,#studio-decision-desk .mine-label{font:10px var(--mono);color:var(--map-muted);letter-spacing:.01em}
+#studio-decision-desk .colname:not(:first-child){padding-left:7px}
+#studio-decision-desk .mine-label{text-align:right}
+#studio-decision-desk .project{font-size:13px;line-height:1.18;align-self:center;font-weight:510;padding:6px 5px 6px 0}
+#studio-decision-desk .mini{display:none}
+#studio-decision-desk .mine{align-self:center;text-align:right;font:600 17px var(--mono);color:var(--map-text)}
+#studio-decision-desk .cluster,#studio-decision-desk .empty{display:flex;align-items:center;align-content:center;gap:5px;flex-wrap:wrap;margin:3px 2px 3px 0;padding:4px 7px;color:var(--map-text);border:1px solid transparent;border-radius:5px;background:transparent}
+#studio-decision-desk .cluster:hover,#studio-decision-desk .cluster[aria-pressed=true]{background:#314a56;border-color:#6a848b}
+#studio-decision-desk .empty{color:#92a9b3;font:12px var(--mono)}
+#studio-decision-desk .pip{display:inline-block;width:9px;height:9px;flex:none}
+#studio-decision-desk .pip.plan{background:var(--plan);border-radius:50%}
+#studio-decision-desk .pip.do{background:var(--do);border-radius:2px}
+#studio-decision-desk .pip.review{background:var(--review);transform:rotate(45deg);width:8px;height:8px;margin:0 .5px}
+#studio-decision-desk .unmapped{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:13px;font:11px var(--mono);color:var(--map-muted)}
+#studio-decision-desk .unknown{display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid var(--map-muted);margin-left:4px}
+#studio-decision-desk .inspector{display:flex;flex-direction:column;min-width:0;padding:21px 19px 16px;border-radius:12px;background:var(--white);border:1px solid var(--rule)}
+#studio-decision-desk .ins-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:18px}
+#studio-decision-desk .eyebrow{color:var(--blue);font:600 10.5px var(--mono);letter-spacing:.085em;text-transform:uppercase}
+#studio-decision-desk .stepper{display:flex;align-items:center;gap:5px;font:11px var(--mono);color:var(--muted-ink)}
+#studio-decision-desk .stepper button{display:grid;place-items:center;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:4px;min-width:25px;min-height:25px;font:16px/1 var(--mono)}
+#studio-decision-desk .stepper button:disabled{opacity:.38;cursor:default}
+#studio-decision-desk .crumb{font-size:12px;color:var(--muted-ink);margin:0 0 7px;overflow-wrap:anywhere}
+#studio-decision-desk .inspector h2{font-size:clamp(22px,2.6cqw,29px);line-height:1.09;letter-spacing:-.047em}
+#studio-decision-desk .reason{margin-top:12px;font-size:13.5px;line-height:1.48;color:var(--muted-ink)}
+#studio-decision-desk .next{margin:17px 0 16px;padding-left:11px;border-left:3px solid var(--blue)}
+#studio-decision-desk .smalltitle{display:block;font:600 10px var(--mono);letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px;color:var(--blue)}
+#studio-decision-desk .next p{font-size:13px;font-weight:560;line-height:1.4}
+#studio-decision-desk .evidence{margin-top:auto;border-top:1px solid var(--rule);padding-top:10px}
+#studio-decision-desk .evidence summary{cursor:pointer;font-size:13px;font-weight:620;padding:5px 0}
+#studio-decision-desk .evidence p{font-size:13px;color:var(--muted-ink);margin:5px 0}
+#studio-decision-desk .foot{margin:12px 2px 0;color:var(--muted-ink);font-size:11.5px}
+#studio-decision-desk .work-row{width:100%;display:grid;grid-template-columns:minmax(90px,.9fr) minmax(90px,1.4fr) 25px;gap:8px;align-items:center;padding:0 4px;min-height:41px;color:var(--map-text);border:0;border-top:1px solid var(--map-line);background:transparent;text-align:left}
+#studio-decision-desk .work-row:hover,#studio-decision-desk .work-row[aria-pressed=true]{background:#314a56}
+#studio-decision-desk .work-row .project{padding-left:2px}
+#studio-decision-desk .bar{height:10px;display:flex;background:#263d48;border-radius:2px;overflow:hidden}
+#studio-decision-desk .bar span{height:100%}
+#studio-decision-desk .bp{background:var(--plan)}#studio-decision-desk .bd{background:var(--do)}#studio-decision-desk .br{background:var(--review)}
+#studio-decision-desk .legend{display:flex;gap:8px 13px;flex-wrap:wrap;margin:0 0 14px;font:11px var(--mono);color:var(--map-muted)}
+#studio-decision-desk .legend span{display:inline-flex;align-items:center;gap:6px}
+#studio-decision-desk .splits{display:grid;gap:7px;margin:16px 0 0;padding:0}
+#studio-decision-desk .splits div{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule);padding:3px 0 7px}
+#studio-decision-desk .splits dt{color:var(--muted-ink)}#studio-decision-desk .splits dd{margin:0;font-family:var(--mono);font-weight:600}
+#studio-decision-desk .jump{margin-top:14px;align-self:flex-start;background:var(--soft);color:var(--blue);border:0;border-radius:5px;padding:8px 11px;font-weight:600;font-size:13px}
+@container(max-width:780px){#studio-decision-desk .inside{padding:20px 16px 13px}#studio-decision-desk .shell{padding:10px 16px}#studio-decision-desk .layout{grid-template-columns:minmax(0,1.7fr) minmax(215px,1fr);gap:10px}#studio-decision-desk .plot,#studio-decision-desk .inspector{padding:15px 12px}#studio-decision-desk .cluster{gap:4px;padding:4px}#studio-decision-desk .unit{font-size:10px}}
+@container(max-width:665px){#studio-decision-desk .layout{grid-template-columns:1fr}#studio-decision-desk .mode{display:none}#studio-decision-desk .ins-top{margin-bottom:8px}#studio-decision-desk .inspector{min-height:200px}#studio-decision-desk .hero{margin-bottom:16px}#studio-decision-desk .shell{justify-content:space-between;gap:5px}#studio-decision-desk .matrow{min-height:43px}#studio-decision-desk .hero p{font-size:14px}#studio-decision-desk .plothead{margin-bottom:12px}}
+@container(max-width:450px){#studio-decision-desk .mini{display:inline}#studio-decision-desk .full{display:none}#studio-decision-desk .inside{padding:15px 9px 12px}#studio-decision-desk .shell{padding:8px 10px}#studio-decision-desk .wordmark{font-size:16px}#studio-decision-desk .brand{gap:5px}#studio-decision-desk .nav button{padding:7px 6px;font-size:12px}#studio-decision-desk .matrow{grid-template-columns:minmax(69px,1.25fr) repeat(3,minmax(0,1fr)) 23px}#studio-decision-desk .colname:not(:first-child){padding-left:3px}#studio-decision-desk .project{font-size:12px}#studio-decision-desk .unit{white-space:normal}#studio-decision-desk .cluster{gap:3px;padding:3px}#studio-decision-desk .pip{width:7px;height:7px}#studio-decision-desk .pip.review{width:6px;height:6px}#studio-decision-desk .unmapped{font-size:10px}}
+@media(pointer:coarse){#studio-decision-desk .matrow{min-height:48px}#studio-decision-desk .matrow.labels{min-height:30px}#studio-decision-desk .stepper button{min-width:40px;min-height:40px}#studio-decision-desk .nav button,#studio-decision-desk .evidence summary{min-height:40px}}
+</style>
+<header class="shell"><div class="brand"><span class="wordmark">Paper Kite</span><span class="slash" aria-hidden="true">/</span><span class="systemname">studio</span></div><nav class="nav" aria-label="Workspace views"><button type="button" id="pd-decisions" aria-pressed="true">Decision desk</button><button type="button" id="pd-work" aria-pressed="false">Portfolio</button></nav><span class="mode">Fictional studio</span></header>
+<main class="inside"><div class="hero"><h1 id="pd-title">12 decisions need you.</h1><p id="pd-sub">Print edition and Listening room account for <strong>7 of 12</strong>.</p></div><div class="layout"><section class="plot" id="pd-plot" aria-label="Initiative map"><div class="plothead"><h2>Decision map</h2><span class="unit">1 mark = 1 decision</span></div><div class="matrow labels" aria-hidden="true"><span class="colname">Initiative</span><span class="colname"><span class="full">Planning</span><span class="mini">Plan</span></span><span class="colname"><span class="full">Doing</span><span class="mini">Do</span></span><span class="colname"><span class="full">Reviewing</span><span class="mini">Review</span></span><span class="mine-label">You</span></div><div class="matrow" role="group" aria-label="Print edition"><span class="project"><span class="full">Print edition</span><span class="mini">Print</span></span><button type="button" class="cluster" data-project="print" data-stage="plan" aria-label="Print edition, Planning, 1 decision" title="Print edition, Planning, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip plan"></i></button><button type="button" class="cluster" data-project="print" data-stage="do" aria-label="Print edition, Doing, 1 decision" title="Print edition, Doing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip do"></i></button><button type="button" class="cluster" data-project="print" data-stage="review" aria-label="Print edition, Reviewing, 2 decisions" title="Print edition, Reviewing, 2 decisions" aria-pressed="true"><i aria-hidden="true" class="pip review"></i><i aria-hidden="true" class="pip review"></i></button><span class="mine">4</span></div><div class="matrow" role="group" aria-label="Listening room"><span class="project"><span class="full">Listening room</span><span class="mini">Listening</span></span><button type="button" class="cluster" data-project="audio" data-stage="plan" aria-label="Listening room, Planning, 1 decision" title="Listening room, Planning, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip plan"></i></button><button type="button" class="cluster" data-project="audio" data-stage="do" aria-label="Listening room, Doing, 1 decision" title="Listening room, Doing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip do"></i></button><button type="button" class="cluster" data-project="audio" data-stage="review" aria-label="Listening room, Reviewing, 1 decision" title="Listening room, Reviewing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip review"></i></button><span class="mine">3</span></div><div class="matrow" role="group" aria-label="Gallery opening"><span class="project"><span class="full">Gallery opening</span><span class="mini">Gallery</span></span><button type="button" class="cluster" data-project="show" data-stage="plan" aria-label="Gallery opening, Planning, 1 decision" title="Gallery opening, Planning, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip plan"></i></button><button type="button" class="cluster" data-project="show" data-stage="do" aria-label="Gallery opening, Doing, 1 decision" title="Gallery opening, Doing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip do"></i></button><span class="empty" aria-label="No reviewing decisions">–</span><span class="mine">2</span></div><div class="matrow" role="group" aria-label="Asset library"><span class="project"><span class="full">Asset library</span><span class="mini">Assets</span></span><span class="empty" aria-label="No planning decisions">–</span><button type="button" class="cluster" data-project="library" data-stage="do" aria-label="Asset library, Doing, 1 decision" title="Asset library, Doing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip do"></i></button><button type="button" class="cluster" data-project="library" data-stage="review" aria-label="Asset library, Reviewing, 1 decision" title="Asset library, Reviewing, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip review"></i></button><span class="mine">2</span></div><div class="matrow" role="group" aria-label="Studio shop"><span class="project"><span class="full">Studio shop</span><span class="mini">Shop</span></span><button type="button" class="cluster" data-project="shop" data-stage="plan" aria-label="Studio shop, Planning, 1 decision" title="Studio shop, Planning, 1 decision" aria-pressed="false"><i aria-hidden="true" class="pip plan"></i></button><span class="empty" aria-label="No doing decisions">–</span><span class="empty" aria-label="No reviewing decisions">–</span><span class="mine">1</span></div><div class="unmapped"><span>All 12 decisions mapped</span><span>5 initiatives</span></div></section><aside class="inspector" id="pd-detail" aria-live="polite" aria-label="Selected item details"><div class="ins-top"><span class="eyebrow">Example decision</span><div class="stepper"><button type="button" data-step="-1" aria-label="Previous decision in this group" disabled>‹</button><span aria-label="Decision 1 of 2">1 / 2</span><button type="button" data-step="1" aria-label="Next decision in this group" >›</button></div></div><p class="crumb">Print / Reviewing<br>Poster proof</p><h2>Approve the dusk-blue ink</h2><p class="reason">Does the proof retain detail in the shadows?</p><div class="next"><span class="smalltitle">What it unlocks</span><p>The printmaker can prepare the full run.</p></div><details class="evidence"><summary>Evidence to check</summary><p>Inspect the paired ink swatches on uncoated stock.</p></details></aside></div><p class="foot" id="pd-foot">Fictional initiatives and example decisions. Select a group to inspect its brief.</p></main></div>
+<script>
+(()=>{
+'use strict';
+const initiatives = [
+  {
+    "id": "print",
+    "name": "Print edition",
+    "short": "Print",
+    "work": [
+      3,
+      4,
+      2
+    ]
+  },
+  {
+    "id": "audio",
+    "name": "Listening room",
+    "short": "Listening",
+    "work": [
+      2,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "show",
+    "name": "Gallery opening",
+    "short": "Gallery",
+    "work": [
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "library",
+    "name": "Asset library",
+    "short": "Assets",
+    "work": [
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "shop",
+    "name": "Studio shop",
+    "short": "Shop",
+    "work": [
+      1,
+      1,
+      1
+    ]
+  }
+];
+const decisions = [
+  {
+    "id": "d1",
+    "project": "print",
+    "stage": "review",
+    "topic": "Poster proof",
+    "title": "Approve the dusk-blue ink",
+    "reason": "Does the proof retain detail in the shadows?",
+    "unlocks": "The printmaker can prepare the full run.",
+    "evidence": "Inspect the paired ink swatches on uncoated stock."
+  },
+  {
+    "id": "d2",
+    "project": "print",
+    "stage": "review",
+    "topic": "Edition credits",
+    "title": "Sign off the colophon",
+    "reason": "Are the edition number and contributor credits correct?",
+    "unlocks": "The booklet can go to press.",
+    "evidence": "Check the proof PDF against the approved credit list."
+  },
+  {
+    "id": "d3",
+    "project": "print",
+    "stage": "plan",
+    "topic": "Print run",
+    "title": "Choose the edition size",
+    "reason": "Which run fits the paper stock on hand?",
+    "unlocks": "The printer can reserve the sheets.",
+    "evidence": "Compare paper inventory with the two print estimates."
+  },
+  {
+    "id": "d4",
+    "project": "print",
+    "stage": "do",
+    "topic": "Cover layout",
+    "title": "Set the spine margin",
+    "reason": "How much extra clearance does the binding require?",
+    "unlocks": "The cover template can be exported.",
+    "evidence": "Compare the folded dummy with the binding specification."
+  },
+  {
+    "id": "d5",
+    "project": "audio",
+    "stage": "plan",
+    "topic": "Opening set",
+    "title": "Choose the opening track",
+    "reason": "Which recording introduces the room at its quietest?",
+    "unlocks": "The sound editor can sequence the set.",
+    "evidence": "Audition the two candidate openings at the installed volume."
+  },
+  {
+    "id": "d6",
+    "project": "audio",
+    "stage": "do",
+    "topic": "Playback",
+    "title": "Set the loop point",
+    "reason": "Where should the soundscape restart?",
+    "unlocks": "The gallery can rehearse the continuous loop.",
+    "evidence": "Listen to the transition at the two marked edit points."
+  },
+  {
+    "id": "d7",
+    "project": "audio",
+    "stage": "review",
+    "topic": "Final mix",
+    "title": "Approve the listening mix",
+    "reason": "Are voices intelligible at the intended listening level?",
+    "unlocks": "The installer can load the final mix.",
+    "evidence": "Compare the reference mix and the room playback notes."
+  },
+  {
+    "id": "d8",
+    "project": "show",
+    "stage": "plan",
+    "topic": "Visitor flow",
+    "title": "Choose the entrance route",
+    "reason": "Which entrance gives guests a clear first view?",
+    "unlocks": "The floor team can place the signs.",
+    "evidence": "Walk through the two routes on the gallery plan."
+  },
+  {
+    "id": "d9",
+    "project": "show",
+    "stage": "do",
+    "topic": "Wall labels",
+    "title": "Set the label height",
+    "reason": "Can both seated and standing visitors read the label?",
+    "unlocks": "The hanging crew can finish the wall.",
+    "evidence": "Compare the two taped label positions on the test wall."
+  },
+  {
+    "id": "d10",
+    "project": "library",
+    "stage": "review",
+    "topic": "Image archive",
+    "title": "Approve the contact sheet",
+    "reason": "Does each image show the complete work?",
+    "unlocks": "The editor can deliver the selected images.",
+    "evidence": "Inspect the numbered contact sheet against the shot list."
+  },
+  {
+    "id": "d11",
+    "project": "library",
+    "stage": "do",
+    "topic": "Archive release",
+    "title": "Choose the download crop",
+    "reason": "Which crop preserves the full artwork edge?",
+    "unlocks": "The public image package can be exported.",
+    "evidence": "Compare both crops to the original scan."
+  },
+  {
+    "id": "d12",
+    "project": "shop",
+    "stage": "plan",
+    "topic": "Shop display",
+    "title": "Choose the window edition",
+    "reason": "Which print should lead the winter display?",
+    "unlocks": "The shop can set the window layout.",
+    "evidence": "Inspect the display mockups at street-view distance."
+  }
+];
+const root = document.getElementById('studio-decision-desk');
+const get = (id) => root.querySelector('#pd-' + id);
+const stages = ['plan','do','review'];
+const labels = {plan:'Planning',do:'Doing',review:'Reviewing'};
+const totals = [10,14,7];
+const projects = new Map(initiatives.map(p => [p.id,p]));
+const visible = initiatives.filter(p => decisions.some(d => d.project === p.id));
+const workGroups = initiatives.filter(p => p.work).map(p => ({...p}));
+// Studio-wide work has no initiative assignment yet.
+const remainder = totals.map((n,i) => n - workGroups.reduce((sum,p) => sum+p.work[i],0));
+workGroups.push({id:'remainder',name:'Studio-wide work',short:'Studio-wide',work:remainder});
+const sum = (arr) => arr.reduce((a,b) => a+b,0);
+workGroups.sort((a,b) => sum(b.work) - sum(a.work));
+const maxWork = Math.max(...workGroups.map(p => sum(p.work)));
+const state = {view:'decisions',project:'print',stage:'review',index:0,workProject:'print'};
+const safe = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stageGroup = (project,stage) => decisions.filter(d => d.project===project && d.stage===stage);
+const dot = stage => '<i aria-hidden="true" class="pip '+stage+'"></i>';
+const nameLabel = p => '<span class="full">'+safe(p.name)+'</span><span class="mini">'+safe(p.short)+'</span>';
+function drawDecisionMap() {
+  const heads = '<div class="matrow labels" aria-hidden="true"><span class="colname">Initiative</span>'+stages.map((s,i)=>'<span class="colname"><span class="full">'+labels[s]+'</span><span class="mini">'+['Plan','Do','Review'][i]+'</span></span>').join('')+'<span class="mine-label">You</span></div>';
+  const rows = visible.map(project => {
+    const cells = stages.map(s => {
+      const matches = stageGroup(project.id,s);
+      if (!matches.length) return '<span class="empty" aria-label="No '+labels[s].toLowerCase()+' decisions">–</span>';
+      const desc = project.name+', '+labels[s]+', '+matches.length+' '+(matches.length===1?'decision':'decisions');
+      return '<button type="button" class="cluster" data-project="'+project.id+'" data-stage="'+s+'" aria-label="'+safe(desc)+'" title="'+safe(desc)+'" aria-pressed="'+(project.id===state.project && s===state.stage)+'">'+matches.map(()=>dot(s)).join('')+'</button>';
+    }).join('');
+    return '<div class="matrow" role="group" aria-label="'+safe(project.name)+'"><span class="project">'+nameLabel(project)+'</span>'+cells+'<span class="mine">'+decisions.filter(d=>d.project===project.id).length+'</span></div>';
+  }).join('');
+  const mapped = decisions.length;
+  get('plot').innerHTML = '<div class="plothead"><h2>Decision map</h2><span class="unit">1 mark = 1 decision</span></div>'+heads+rows+'<div class="unmapped"><span>All '+mapped+' decisions mapped</span><span>5 initiatives</span></div>';
+}
+function drawDecision() {
+  const group = stageGroup(state.project,state.stage);
+  const item = group[state.index];
+  const project = projects.get(state.project);
+  get('detail').innerHTML = '<div class="ins-top"><span class="eyebrow">Example decision</span><div class="stepper"><button type="button" data-step="-1" aria-label="Previous decision in this group" '+(state.index===0?'disabled':'')+'>‹</button><span aria-label="Decision '+(state.index+1)+' of '+group.length+'">'+(state.index+1)+' / '+group.length+'</span><button type="button" data-step="1" aria-label="Next decision in this group" '+(state.index===group.length-1?'disabled':'')+'>›</button></div></div><p class="crumb">'+safe(project.short)+' / '+labels[item.stage]+'<br>'+safe(item.topic)+'</p><h2>'+safe(item.title)+'</h2><p class="reason">'+safe(item.reason)+'</p><div class="next"><span class="smalltitle">What it unlocks</span><p>'+safe(item.unlocks)+'</p></div><details class="evidence"><summary>Evidence to check</summary><p>'+safe(item.evidence)+'</p></details>';
+}
+function drawWorkMap() {
+  const rows = workGroups.map(p => {
+    const parts = p.work.map((v,i) => '<span class="'+['bp','bd','br'][i]+'" style="width:'+v/maxWork*100+'%"></span>').join('');
+    const desc = p.name+', '+sum(p.work)+' work items. '+p.work.map((n,i)=>labels[stages[i]]+' '+n).join(', ');
+    return '<button type="button" class="work-row" data-work="'+p.id+'" aria-label="'+safe(desc)+'" aria-pressed="'+(state.workProject===p.id)+'"><span class="project">'+nameLabel(p)+'</span><span class="bar" aria-hidden="true">'+parts+'</span><span class="mine">'+sum(p.work)+'</span></button>';
+  }).join('');
+  get('plot').innerHTML = '<div class="plothead"><h2>Work by initiative</h2><span class="unit">Shared scale · 0–'+maxWork+' items</span></div><div class="legend">'+stages.map((s,i)=>'<span>'+dot(s)+labels[s]+' '+totals[i]+'</span>').join('')+'</div>'+rows;
+}
+function drawWork() {
+  const p = workGroups.find(p => p.id===state.workProject);
+  const n = decisions.filter(d => d.project===p.id).length;
+  const note = n? n+' '+(n===1?'decision is':'decisions are')+' waiting for you in this initiative.':'These studio-wide items have no initiative assignment.';
+  get('detail').innerHTML = '<div class="ins-top"><span class="eyebrow">Initiative detail</span></div><p class="crumb">'+safe(p.name)+'</p><h2>'+sum(p.work)+' work items</h2><dl class="splits">'+stages.map((s,i)=>'<div><dt>'+labels[s]+'</dt><dd>'+p.work[i]+'</dd></div>').join('')+'</dl><p class="reason">'+safe(note)+'</p>'+(n?'<button class="jump" type="button" data-jump="'+p.id+'">Inspect decisions →</button>':'');
+}
+function drawAll() {
+  const isDesk = state.view==='decisions';
+  get('decisions').setAttribute('aria-pressed',String(isDesk));
+  get('work').setAttribute('aria-pressed',String(!isDesk));
+  get('title').textContent = isDesk?'12 decisions need you.':'31 work items in flight.';
+  get('sub').innerHTML = isDesk?'Print edition and Listening room account for <strong>7 of 12</strong>.':'<strong>14 are in Doing.</strong> Print edition has the largest workload at 9.';
+  get('foot').textContent = isDesk?'Fictional initiatives and example decisions. Select a group to inspect its brief.':'Fictional studio workload. Each bar uses the same scale.';
+  if(isDesk){drawDecisionMap();drawDecision();}else{drawWorkMap();drawWork();}
+}
+function selectInPlot(buttons,active) {
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===active)));
+}
+function revealSmallDetail() {
+  if(root.clientWidth<=665) get('detail').scrollIntoView({block:'nearest',behavior:'instant'});
+}
+get('decisions').addEventListener('click',()=>{state.view='decisions';drawAll();});
+get('work').addEventListener('click',()=>{state.view='work';drawAll();});
+get('plot').addEventListener('click',e=>{
+  const target=e.target.closest('button');
+  if(!target) return;
+  if(target.dataset.project){state.project=target.dataset.project;state.stage=target.dataset.stage;state.index=0;selectInPlot(get('plot').querySelectorAll('.cluster'),target);drawDecision();}
+  else if(target.dataset.work){state.workProject=target.dataset.work;selectInPlot(get('plot').querySelectorAll('.work-row'),target);drawWork();}
+  revealSmallDetail();
+});
+get('detail').addEventListener('click',e=>{
+  const target=e.target.closest('button');
+  if(!target) return;
+  if(target.dataset.step){state.index+=Number(target.dataset.step);drawDecision();const stepper=get('detail').querySelector('[data-step="'+target.dataset.step+'"]:not(:disabled)')||get('detail').querySelector('[data-step]:not(:disabled)');if(stepper)stepper.focus({preventScroll:true});}
+  else if(target.dataset.jump){state.project=target.dataset.jump;const first=decisions.find(d=>d.project===state.project);state.stage=first.stage;state.index=0;state.view='decisions';drawAll();const selected=get('plot').querySelector('button[aria-pressed=true]');if(selected)selected.focus({preventScroll:true});}
+});
+drawAll();
+})();
+</script>
+</body></html>
