@@ -7,6 +7,7 @@
 
 ### 2026-12
 
+- 2026-12-06 · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-05 · [Check whether OpenMetadata’s maintenance release applies](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-04 · [Find the deliveries a revised promise makes look on time](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-03 · [Watch the last mile of one routine request](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)

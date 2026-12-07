@@ -4,22 +4,23 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (32)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (33)
 - [Analytics and visualization](#analytics-and-visualization) (28)
-- [Applied ML and statistics](#applied-ml-and-statistics) (10)
+- [Applied ML and statistics](#applied-ml-and-statistics) (11)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (26)
 - [Data engineering and architecture](#data-engineering-and-architecture) (31)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (22)
-- [Knowledge and retrieval](#knowledge-and-retrieval) (19)
-- [Manufacturing and quality](#manufacturing-and-quality) (28)
+- [Knowledge and retrieval](#knowledge-and-retrieval) (20)
+- [Manufacturing and quality](#manufacturing-and-quality) (29)
 - [Other research](#other-research) (1)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
-- [Platform reliability and access](#platform-reliability-and-access) (14)
+- [Platform reliability and access](#platform-reliability-and-access) (15)
 - [Technical leadership and learning](#technical-leadership-and-learning) (19)
 
 ## Aerospace, telemetry and test
 
+- 2026-12-06 · #5 · [Audit one in-space-manufacturing claim from buyer backward](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-04 · #3 · [See how far apart two instruments read](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-02 · #2 · [Ask what is still physically true at shift change](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 - 2026-12-01 · #5 · [Check what both “redundant” paths depend on](briefs/2026/Nightly-Research-Suggestions-2026-12-01.md)
@@ -86,6 +87,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Applied ML and statistics
 
+- 2026-12-06 · #3 · [Reality-check a telemetry baseline on Pneuma](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-11-29 · #3 · [Check whether “80% likely” means what readers think](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
 - 2026-11-23 · #3 · [Ask whether the model works on a genuinely new build](briefs/2026/Nightly-Research-Suggestions-2026-11-23.md)
 - 2026-11-15 · #4 · [Check whether “unimportant” predictors are substitutes](briefs/2026/Nightly-Research-Suggestions-2026-11-15.md)
@@ -187,6 +189,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Knowledge and retrieval
 
+- 2026-12-06 · #4 · [Turn one fault procedure into structured knowledge—without automating it](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-03 · #4 · [Check how far a vocabulary match should travel](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-12-01 · #4 · [Assess today’s direct Drive-to-BigQuery preview](briefs/2026/Nightly-Research-Suggestions-2026-12-01.md)
 - 2026-11-27 · #3 · [Preserve technical meaning while cleaning search text](briefs/2026/Nightly-Research-Suggestions-2026-11-27.md)
@@ -209,6 +212,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-06 · #2 · [Define “quality-safe restart” for one manufacturing data flow](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-03 · #3 · [Count the parts that passed on the first try](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-12-02 · #5 · [Find where one materials model stops fitting](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 - 2026-12-01 · #2 · [Put process stability ahead of a capability score](briefs/2026/Nightly-Research-Suggestions-2026-12-01.md)
@@ -287,6 +291,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Platform reliability and access
 
+- 2026-12-06 · #1 · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-05 · #1 · [Check whether OpenMetadata’s maintenance release applies](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-11-29 · #5 · [Investigate a simpler static frontend package](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
 - 2026-11-27 · #4 · [Put a limit on migration lock waits](briefs/2026/Nightly-Research-Suggestions-2026-11-27.md)
