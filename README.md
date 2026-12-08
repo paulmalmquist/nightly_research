@@ -16,6 +16,7 @@
 
 - [Relativity_Research_Report.docx](reports/Relativity_Research_Report.docx)
 - [The-Final-Cut-Protocol.md](reports/The-Final-Cut-Protocol.md)
+- [paul-os-decision-desk.html](reports/paul-os-decision-desk.html)
 
 ## Adding a brief
 
