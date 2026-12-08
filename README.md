@@ -1,16 +1,16 @@
 # Paul’s research archive
 
-47 nightly briefs with 255 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+48 nightly briefs with 260 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
 
 [Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
 
 ## Latest nightly briefs
 
+- **2026-12-07** · [Make the simple schedule earn its keep](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
 - **2026-12-06** · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - **2026-12-05** · [Check whether OpenMetadata’s maintenance release applies](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - **2026-12-04** · [Find the deliveries a revised promise makes look on time](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - **2026-12-03** · [Watch the last mile of one routine request](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
-- **2026-12-02** · [Price the same basket of work twice](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 
 ## Research reports
 

@@ -12,7 +12,7 @@ Each link opens the original brief. The number identifies the idea within it.
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (22)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (20)
 - [Manufacturing and quality](#manufacturing-and-quality) (29)
-- [Other research](#other-research) (1)
+- [Other research](#other-research) (6)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
 - [Platform reliability and access](#platform-reliability-and-access) (15)
@@ -244,6 +244,11 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-07 · #1 · [Make the simple schedule earn its keep](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
+- 2026-12-07 · #2 · [Let one Grafana panel show the chosen limit](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
+- 2026-12-07 · #3 · [Treat test-facility cleanup as part of the test design](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
+- 2026-12-07 · #4 · [Sample AI usefulness; stop scoring AI volume](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
+- 2026-12-07 · #5 · [Export the tempo map instead of repairing every stem](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
 - 2026-12-05 · #5 · [Borrow NASA’s language for one external data handoff](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 
 ## Paul OS App Scout
