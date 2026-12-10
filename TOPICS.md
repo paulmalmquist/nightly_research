@@ -12,7 +12,7 @@ Each link opens the original brief. The number identifies the idea within it.
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (22)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (20)
 - [Manufacturing and quality](#manufacturing-and-quality) (29)
-- [Other research](#other-research) (11)
+- [Other research](#other-research) (16)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
 - [Platform reliability and access](#platform-reliability-and-access) (15)
@@ -244,6 +244,11 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-09 · #1 · [Prove the live-dimension semantics in 90 minutes](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
+- 2026-12-09 · #2 · [Close the GitLab patch question with one fact](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
+- 2026-12-09 · #3 · [Let FAA's structured failure codes earn their keep before using NLP](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
+- 2026-12-09 · #4 · [Scope NASA's 733-GB SuperGlass release before downloading it](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
+- 2026-12-09 · #5 · [Try to falsify one freight early-warning signal](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
 - 2026-12-08 · #1 · [Read the Power BI switches before touching them](briefs/2026/Nightly-Research-Suggestions-2026-12-08.md)
 - 2026-12-08 · #2 · [Cap noisy dbt checks without hiding failure](briefs/2026/Nightly-Research-Suggestions-2026-12-08.md)
 - 2026-12-08 · #3 · [Trace one CMM result back to probe points](briefs/2026/Nightly-Research-Suggestions-2026-12-08.md)
