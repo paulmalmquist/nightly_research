@@ -1,0 +1,39 @@
+<section id="a-inspect" class="a-inspect" hidden aria-label="Access comparison">
+  <p class="a-kicker" id="a-call"></p>
+  <h2 id="a-question"></h2>
+  <p class="a-actor" id="a-actor"></p>
+  <section id="a-ask" hidden>
+    <h3>What Claude received</h3>
+    <p id="a-ask-input"></p>
+    <h3>Tool requested</h3>
+    <p class="a-incoming" id="a-tool-name"></p>
+    <p class="a-note">The context service resolves the caller when it executes this tool.</p>
+  </section>
+  <section id="a-check" hidden>
+    <h3>Host access trace</h3>
+    <ol class="a-log" id="a-checks"></ol>
+  </section>
+  <section id="a-answer" hidden>
+    <h3>Evidence sent to Claude</h3>
+    <div class="a-evidence"><strong id="a-source"></strong><p id="a-excerpt"></p></div>
+    <dl class="a-facts" id="a-facts"></dl>
+    <h3>Claude’s answer</h3>
+    <p class="a-outgoing" id="a-answer-text"></p>
+  </section>
+  <section class="a-selection" id="a-selected" hidden aria-live="polite">
+    <div class="a-selected-head"><h3 id="a-selected-title"></h3><button id="a-close" type="button" aria-label="Close selected object">×</button></div>
+    <pre id="a-selected-body"></pre>
+  </section>
+  <details class="a-raw" id="a-exact">
+    <summary id="a-exact-label"></summary>
+    <div class="a-record" id="a-api"><h4>Request</h4><pre id="a-request"></pre><h4>Response</h4><pre id="a-response"></pre></div>
+    <div class="a-record" id="a-host"><h4>Host event</h4><pre id="a-host-event"></pre></div>
+  </details>
+  <section class="a-status" aria-label="Status in the supplied architecture">
+    <h3>Architecture in the photo</h3>
+    <div><span class="a-tag" data-status="Live">Live</span><span>Entra group, Bifrost, Context MCP, access filter</span></div>
+    <div><span class="a-tag" data-status="Proposed">Proposed</span><span>Group X space and original-source access check</span></div>
+    <details class="a-raw"><summary>Component details</summary><ul id="a-components"></ul></details>
+  </section>
+  <p class="a-note">Both callers, their grants and these model calls are synthetic. Both callers have an independent warehouse grant in this example.</p>
+</section>

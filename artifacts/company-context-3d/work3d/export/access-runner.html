@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Access comparison snapshot</title>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script src="../material.js"></script>
+<script src="../scene.js"></script>
+<script src="../details.js"></script>
+<script src="../replay-data.js"></script>
+<script src="../replay-scene.js"></script>
+<script src="../replay-layer.js"></script>
+<script src="../access-data.js"></script>
+<script src="../access-scene.js"></script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFExporter} from './node_modules/three/examples/jsm/exporters/GLTFExporter.js';
+import {GLTFLoader} from './node_modules/three/examples/jsm/loaders/GLTFLoader.js';
+
+const renderCamera = (model) => {
+  const cfg = window.exportView;
+  const aspect = 1024 / 660;
+  const height = Math.max(cfg.height, cfg.width / aspect);
+  const halfY = height/2;
+  const halfX = halfY*aspect;
+  const cam = new THREE.OrthographicCamera(-halfX, halfX, halfY, -halfY, 0.5, 100);
+  cam.name = 'Overview';
+  const target = new THREE.Vector3(...cfg.center);
+  cam.position.set(...cfg.direction).normalize().multiplyScalar(20).add(target);
+  cam.lookAt(target);
+  cam.updateMatrixWorld(true);
+  if (model) {
+    model.updateMatrixWorld(true);
+    const point = new THREE.Vector3(), box = new THREE.Box2();
+    model.traverseVisible(node => {
+      if (!node.isMesh) return;
+      const positions = node.geometry.attributes.position;
+      for (let i=0; i<positions.count; i++) {
+        point.fromBufferAttribute(positions,i).applyMatrix4(node.matrixWorld).applyMatrix4(cam.matrixWorldInverse);
+        box.expandByPoint(new THREE.Vector2(point.x, point.y));
+      }
+    });
+    const mid=box.getCenter(new THREE.Vector2()), span=box.getSize(new THREE.Vector2());
+    const fitHeight=Math.max(height, span.y*1.14, span.x/aspect*1.14);
+    cam.translateX(mid.x); cam.translateY(mid.y);
+    cam.top=fitHeight/2; cam.bottom=-cam.top; cam.right=cam.top*aspect; cam.left=-cam.right;
+    cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
+  }
+  return cam;
+};
+
+function encode(array) {
+  let encoded = '';
+  const bytes = new Uint8Array(array);
+  for (let offset = 0; offset < bytes.length; offset += 16384) {
+    encoded += String.fromCharCode(...bytes.subarray(offset, offset + 16384));
+  }
+  return btoa(encoded);
+}
+
+window.exportModel = async (profile) => {
+  const scene = new THREE.Scene();
+  const group = new THREE.Group();
+  group.name = 'Claim trace';
+  scene.name = 'Supplier quality';
+  const model = window.buildTraceScene(THREE, group);
+  model.select(null);
+  group.traverse(node => {
+    const id = node.userData?.id;
+    if (id && !node.name) node.name = id;
+    if (id && node.isGroup && window.TRACE_DETAILS?.[id]) {
+      const {title, kind, description, fields, links} = window.TRACE_DETAILS[id];
+      Object.assign(node.userData, {title, kind, description, fields, links});
+    }
+  });
+  const trace = window.COMPANY_ACCESS.profiles[profile];
+  if (!trace || !trace.synthetic) throw new Error('Unknown illustrative access profile');
+  const snapshot = trace.calls[1];
+  const actor = profile === 'member' ? 'Supplier Quality member' : 'Nonmember';
+  const assembly = new THREE.Group();
+  assembly.name = 'Company Context Layer and Semantic Layer';
+  assembly.add(group); scene.add(assembly);
+  const replay = window.attachCompanyReplay(THREE,assembly,group,model.anchors);
+  replay.show(snapshot);
+  const returned = snapshot.input.findIndex(item=>item.role==='user_tool_result');
+  if (returned >= 0) replay.physical.select(returned);
+  // Give the selected block's print outline a physical thickness for native viewers.
+  const rims = [];
+  replay.group.traverseVisible(node => { if (node.isLineLoop) rims.push(node); });
+  for (const rim of rims) {
+    const positions = rim.geometry.attributes.position;
+    const points = Array.from({length:positions.count},(_,i)=>new THREE.Vector3().fromBufferAttribute(positions,i));
+    const path = new THREE.CurvePath();
+    for (let i=0; i<points.length; i++) {
+      const a = points[i], b = points[(i+1)%points.length];
+      if (a.distanceToSquared(b)>1e-12) path.add(new THREE.LineCurve3(a,b));
+    }
+    const outline = new THREE.Mesh(new THREE.TubeGeometry(path,128,.008,6,true),
+      new THREE.MeshStandardMaterial({color:rim.material.color,roughness:.9}));
+    outline.name = rim.name;
+    outline.position.copy(rim.position); outline.scale.copy(rim.scale); outline.quaternion.copy(rim.quaternion);
+    rim.parent.add(outline); rim.visible=false;
+  }
+  replay.group.name = 'Call 2 – model input and output';
+  replay.group.userData.syntheticReplay = {
+    branch:trace.id, profile, call:2, request:snapshot.request, response:snapshot.response,
+    evidenceSourceIds:snapshot.evidenceSourceIds, referencedSourceIds:snapshot.referencedSourceIds
+  };
+  const access = window.attachAccessScene(THREE,assembly,group,model.anchors);
+  access.show(profile,'answer');
+  access.group.userData.accessDecisions = {profile, source:'synthetic example',
+    decision:trace.access, hostEvents:trace.hostEvents,
+    architectureStatus:window.COMPANY_ACCESS.statuses};
+  scene.name = 'Supplier Quality access – '+actor+' – call 2';
+  group.userData.description = 'Illustrative company context and semantic layer. '+actor+
+    ' asks whether A17 passed R42. The map shows which source provided the material returned on call 2.';
+  group.userData.replay = {scenario:'illustrative',branch:trace.id,call:2};
+  assembly.updateMatrixWorld(true);
+  scene.add(renderCamera(assembly));
+  scene.updateMatrixWorld(true);
+  const exporter = new GLTFExporter();
+  // Three r160 writes full orthographic spans; glTF xmag/ymag represent half spans.
+  exporter.register(writer => ({afterParse() {
+    for (const camera of writer.json.cameras || []) if (camera.type === 'orthographic') {
+      camera.orthographic.xmag /= 2; camera.orthographic.ymag /= 2;
+    }
+  }}));
+  const data = await exporter.parseAsync(scene, {binary: true, onlyVisible: true, maxTextureSize: 2048});
+  return encode(data);
+};
+
+window.previewExport = async (url) => {
+  const gltf = await new GLTFLoader().loadAsync(url);
+  const scene = new THREE.Scene(); scene.add(gltf.scene);
+  scene.background = new THREE.Color('#f6f6f1');
+  const hemisphere = new THREE.HemisphereLight(0xffffff, 0xe3dcd6, 2.3);
+  scene.add(hemisphere);
+  const key = new THREE.DirectionalLight(0xfff9ed, 2.5);
+  key.position.set(-5,12,9);
+  scene.add(key);
+  const size = [1024,660];
+  const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+  renderer.setSize(...size);
+  renderer.setPixelRatio(1);
+  document.body.style.margin = '0';
+  document.body.append(renderer.domElement);
+  const camera = gltf.cameras[0] || renderCamera();
+  camera.aspect = size[0] / size[1];
+  camera.updateProjectionMatrix();
+  renderer.render(scene, camera);
+  const bounds = new THREE.Box3().setFromObject(scene);
+  return {nodes: scene.children.length, cameras: gltf.cameras.length, bounds: [bounds.min.toArray(), bounds.max.toArray()]};
+};
+</script>
