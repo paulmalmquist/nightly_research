@@ -7,6 +7,7 @@
 
 ### 2026-12
 
+- 2026-12-10 · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 - 2026-12-09 · [Prove the live-dimension semantics in 90 minutes](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
 - 2026-12-08 · [Read the Power BI switches before touching them](briefs/2026/Nightly-Research-Suggestions-2026-12-08.md)
 - 2026-12-07 · [Make the simple schedule earn its keep](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)

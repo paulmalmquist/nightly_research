@@ -12,7 +12,7 @@ Each link opens the original brief. The number identifies the idea within it.
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (22)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (20)
 - [Manufacturing and quality](#manufacturing-and-quality) (29)
-- [Other research](#other-research) (16)
+- [Other research](#other-research) (21)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
 - [Platform reliability and access](#platform-reliability-and-access) (15)
@@ -244,6 +244,11 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-10 · #1 · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
+- 2026-12-10 · #2 · [Interview the maintenance decision before modeling failure](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
+- 2026-12-10 · #3 · [Use one query to ignore most cloud-release noise](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
+- 2026-12-10 · #4 · [Build one public aerospace financial baseline—with uncertainty visible](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
+- 2026-12-10 · #5 · [Update: prove whether a paused batch actually avoids rework](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 - 2026-12-09 · #1 · [Prove the live-dimension semantics in 90 minutes](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
 - 2026-12-09 · #2 · [Close the GitLab patch question with one fact](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
 - 2026-12-09 · #3 · [Let FAA's structured failure codes earn their keep before using NLP](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
