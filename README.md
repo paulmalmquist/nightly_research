@@ -1,16 +1,16 @@
 # Paul’s research archive
 
-51 nightly briefs with 275 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+52 nightly briefs with 281 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
 
 [Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
 
 ## Latest nightly briefs
 
+- **2026-12-11** · [Let the new linter audition before it joins CI](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - **2026-12-10** · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 - **2026-12-09** · [Prove the live-dimension semantics in 90 minutes](briefs/2026/Nightly-Research-Suggestions-2026-12-09.md)
 - **2026-12-08** · [Read the Power BI switches before touching them](briefs/2026/Nightly-Research-Suggestions-2026-12-08.md)
 - **2026-12-07** · [Make the simple schedule earn its keep](briefs/2026/Nightly-Research-Suggestions-2026-12-07.md)
-- **2026-12-06** · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 
 ## Research reports
 
