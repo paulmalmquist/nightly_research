@@ -4,22 +4,23 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (34)
-- [Analytics and visualization](#analytics-and-visualization) (29)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (35)
+- [Analytics and visualization](#analytics-and-visualization) (30)
 - [Applied ML and statistics](#applied-ml-and-statistics) (12)
-- [Creative technology and citizen science](#creative-technology-and-citizen-science) (26)
+- [Creative technology and citizen science](#creative-technology-and-citizen-science) (27)
 - [Data engineering and architecture](#data-engineering-and-architecture) (32)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (23)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (21)
 - [Manufacturing and quality](#manufacturing-and-quality) (29)
-- [Other research](#other-research) (21)
+- [Other research](#other-research) (23)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (20)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (21)
 - [Platform reliability and access](#platform-reliability-and-access) (15)
 - [Technical leadership and learning](#technical-leadership-and-learning) (19)
 
 ## Aerospace, telemetry and test
 
+- 2026-12-12 · #4 · [Translate a clean test run into a reliability bound](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-11 · #3 · [Replay duplicates and disconnects before trusting a machine count](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-06 · #5 · [Audit one in-space-manufacturing claim from buyer backward](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-04 · #3 · [See how far apart two instruments read](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
@@ -57,6 +58,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-12 · #1 · [Put the respondents behind the percentage](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-11 · #4 · [Turn one good visual into a reusable style, not a copied report](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-05 · #2 · [Find Power BI reports that still depend on Q&A](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-04 · #4 · [Keep “unknown station” separate from “all stations”](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
@@ -104,6 +106,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Creative technology and citizen science
 
+- 2026-12-12 · #6 · [Find the transparent layer costing the most frame time](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-04 · #6 · [Turn a grouped drum stem into editable hits](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-02 · #6 · [Borrow a drummer’s timing for a bass line](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
 - 2026-11-30 · #6 · [Use grouped drums as a musical trigger](briefs/2026/Nightly-Research-Suggestions-2026-11-30.md)
@@ -250,6 +253,8 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-12 · #2 · [Catch a join that multiplies labor hours](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
+- 2026-12-12 · #5 · [Give a recovery update two dates](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-10 · #1 · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 - 2026-12-10 · #2 · [Interview the maintenance decision before modeling failure](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 - 2026-12-10 · #3 · [Use one query to ignore most cloud-release noise](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
@@ -294,6 +299,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-12 · #3 · [Price the exposed share of a supplier quote](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-05 · #3 · [Look for one supplier shared by multiple critical paths](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-04 · #1 · [Find the deliveries a revised promise makes look on time](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-02 · #1 · [Price the same basket of work twice](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
