@@ -4,22 +4,23 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (35)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (36)
 - [Analytics and visualization](#analytics-and-visualization) (30)
 - [Applied ML and statistics](#applied-ml-and-statistics) (12)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (27)
-- [Data engineering and architecture](#data-engineering-and-architecture) (32)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (23)
+- [Data engineering and architecture](#data-engineering-and-architecture) (33)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (24)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (21)
-- [Manufacturing and quality](#manufacturing-and-quality) (29)
+- [Manufacturing and quality](#manufacturing-and-quality) (30)
 - [Other research](#other-research) (23)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (21)
-- [Platform reliability and access](#platform-reliability-and-access) (15)
-- [Technical leadership and learning](#technical-leadership-and-learning) (19)
+- [Platform reliability and access](#platform-reliability-and-access) (16)
+- [Technical leadership and learning](#technical-leadership-and-learning) (20)
 
 ## Aerospace, telemetry and test
 
+- 2026-12-13 · #3 · [Give a finished data feed an end date](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-12 · #4 · [Translate a clean test run into a reliability bound](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-11 · #3 · [Replay duplicates and disconnects before trusting a machine count](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-06 · #5 · [Audit one in-space-manufacturing claim from buyer backward](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
@@ -136,6 +137,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-13 · #2 · [See whether a valid code disappears on import](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #2 · [Share a trace event, not the whole factory history](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-05 · #4 · [Test whether dbt can expose the missing edge without exposing the model](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-12-03 · #2 · [See whether BigQuery can improve a query you already write](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
@@ -171,6 +173,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-13 · #1 · [Find the part that limits Friday’s build](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #1 · [Let the new linter audition before it joins CI](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-04 · #2 · [Check which models dbt selects after a shared macro changes](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-04 · #5 · [Make adjacent actions easier to hit in a dense table](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
@@ -221,6 +224,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-13 · #4 · [Ask what a second lab must demonstrate](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-06 · #2 · [Define “quality-safe restart” for one manufacturing data flow](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-03 · #3 · [Count the parts that passed on the first try](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-12-02 · #5 · [Find where one materials model stops fitting](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
@@ -323,6 +327,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Platform reliability and access
 
+- 2026-12-13 · #6 · [Change when someone reads PostgreSQL release notes](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-06 · #1 · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-05 · #1 · [Check whether OpenMetadata’s maintenance release applies](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
 - 2026-11-29 · #5 · [Investigate a simpler static frontend package](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
@@ -341,6 +346,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Technical leadership and learning
 
+- 2026-12-13 · #5 · [Remove the last step from one teaching example](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-03 · #1 · [Watch the last mile of one routine request](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-11-30 · #4 · [Rehearse a plan’s failure while changes are cheap](briefs/2026/Nightly-Research-Suggestions-2026-11-30.md)
 - 2026-11-29 · #2 · [Separate “learn it” from “do it again”](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
