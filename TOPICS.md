@@ -4,13 +4,13 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (36)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (37)
 - [Analytics and visualization](#analytics-and-visualization) (30)
 - [Applied ML and statistics](#applied-ml-and-statistics) (12)
-- [Creative technology and citizen science](#creative-technology-and-citizen-science) (27)
-- [Data engineering and architecture](#data-engineering-and-architecture) (33)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (24)
-- [Knowledge and retrieval](#knowledge-and-retrieval) (21)
+- [Creative technology and citizen science](#creative-technology-and-citizen-science) (28)
+- [Data engineering and architecture](#data-engineering-and-architecture) (34)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (25)
+- [Knowledge and retrieval](#knowledge-and-retrieval) (22)
 - [Manufacturing and quality](#manufacturing-and-quality) (30)
 - [Other research](#other-research) (23)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
@@ -20,6 +20,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Aerospace, telemetry and test
 
+- 2026-12-14 · #3 · [Look at test errors in the order the measurements happened](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · #3 · [Give a finished data feed an end date](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-12 · #4 · [Translate a clean test run into a reliability bound](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-11 · #3 · [Replay duplicates and disconnects before trusting a machine count](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
@@ -107,6 +108,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Creative technology and citizen science
 
+- 2026-12-14 · #5 · [Finish one chorus from the takes you already like](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-12 · #6 · [Find the transparent layer costing the most frame time](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-04 · #6 · [Turn a grouped drum stem into editable hits](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
 - 2026-12-02 · #6 · [Borrow a drummer’s timing for a bass line](briefs/2026/Nightly-Research-Suggestions-2026-12-02.md)
@@ -137,6 +139,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-14 · #4 · [Swap two columns in a harmless SQL example](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · #2 · [See whether a valid code disappears on import](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #2 · [Share a trace event, not the whole factory history](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-05 · #4 · [Test whether dbt can expose the missing edge without exposing the model](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
@@ -173,6 +176,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-14 · #1 · [Test the path to a blocker before redrawing the desk](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · #1 · [Find the part that limits Friday’s build](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #1 · [Let the new linter audition before it joins CI](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-04 · #2 · [Check which models dbt selects after a shared macro changes](briefs/2026/Nightly-Research-Suggestions-2026-12-04.md)
@@ -200,6 +204,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Knowledge and retrieval
 
+- 2026-12-14 · #2 · [Try one graph question against tables you already have](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-11 · #5 · [Test retrieval on the figures that flat text loses](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-06 · #4 · [Turn one fault procedure into structured knowledge—without automating it](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-03 · #4 · [Check how far a vocabulary match should travel](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
