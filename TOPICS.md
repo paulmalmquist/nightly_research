@@ -6,13 +6,13 @@ Each link opens the original brief. The number identifies the idea within it.
 
 - [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (37)
 - [Analytics and visualization](#analytics-and-visualization) (30)
-- [Applied ML and statistics](#applied-ml-and-statistics) (12)
+- [Applied ML and statistics](#applied-ml-and-statistics) (13)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (28)
-- [Data engineering and architecture](#data-engineering-and-architecture) (34)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (25)
+- [Data engineering and architecture](#data-engineering-and-architecture) (35)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (26)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (22)
-- [Manufacturing and quality](#manufacturing-and-quality) (30)
-- [Other research](#other-research) (23)
+- [Manufacturing and quality](#manufacturing-and-quality) (31)
+- [Other research](#other-research) (24)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (21)
 - [Platform reliability and access](#platform-reliability-and-access) (16)
@@ -93,6 +93,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Applied ML and statistics
 
+- 2026-12-15 · #2 · [Replay a forecast using what the planner knew that day](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-11 · #6 · [Measure what context buys before building manufacturing AI plumbing](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-06 · #3 · [Reality-check a telemetry baseline on Pneuma](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-11-29 · #3 · [Check whether “80% likely” means what readers think](briefs/2026/Nightly-Research-Suggestions-2026-11-29.md)
@@ -139,6 +140,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-15 · #3 · [Check the capital letter in a telemetry unit](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-14 · #4 · [Swap two columns in a harmless SQL example](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · #2 · [See whether a valid code disappears on import](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #2 · [Share a trace event, not the whole factory history](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
@@ -176,6 +178,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-15 · #5 · [Let an unchanged file cost one small response](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-14 · #1 · [Test the path to a blocker before redrawing the desk](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · #1 · [Find the part that limits Friday’s build](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-11 · #1 · [Let the new linter audition before it joins CI](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
@@ -229,6 +232,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-15 · #1 · [Count the work an inspection model hands to a human](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-13 · #4 · [Ask what a second lab must demonstrate](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-06 · #2 · [Define “quality-safe restart” for one manufacturing data flow](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
 - 2026-12-03 · #3 · [Count the parts that passed on the first try](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
@@ -262,6 +266,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-15 · #4 · [Count one bin before revealing the expected quantity](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-12 · #2 · [Catch a join that multiplies labor hours](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-12 · #5 · [Give a recovery update two dates](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-10 · #1 · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)

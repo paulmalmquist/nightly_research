@@ -1,16 +1,16 @@
 # Paul’s research archive
 
-55 nightly briefs with 298 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+56 nightly briefs with 303 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
 
 [Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
 
 ## Latest nightly briefs
 
+- **2026-12-15** · [Count the work an inspection model hands to a human](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - **2026-12-14** · [Test the path to a blocker before redrawing the desk](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - **2026-12-13** · [Find the part that limits Friday’s build](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - **2026-12-12** · [Put the respondents behind the percentage](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - **2026-12-11** · [Let the new linter audition before it joins CI](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
-- **2026-12-10** · [Make the rate claim survive a representative-scale test](briefs/2026/Nightly-Research-Suggestions-2026-12-10.md)
 
 ## Research reports
 
