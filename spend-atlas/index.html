@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Spend atlas · Cloud spend</title>
+<style>:root{--sheet:#fcfbf7;--page:#f6f5ef;--ink:#182c26;--muted:#566861;--line:#d4d8ca;--llm:#7350b0;--cloud:#16795d;--mint:#93dcba;--lilac:#c5a9f1;--sans:"DM Sans","Avenir Next",Avenir,Arial,sans-serif;--serif:Georgia,"Times New Roman",serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scrollbar-gutter:stable}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.4 var(--sans);-webkit-font-smoothing:antialiased}button,select{font:inherit;color:inherit}button,a,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer;border:0;background:transparent;padding:0}button:disabled{cursor:default}a{color:inherit}button:focus-visible,a:focus-visible,select:focus-visible,[role=button]:focus-visible{outline:3px solid #8768d0;outline-offset:3px}main:focus{outline:0}button,select{touch-action:manipulation}.skip{position:absolute;left:10px;top:-80px;z-index:3}.skip:focus{top:8px;background:white;padding:8px}.mast{border-bottom:1px solid var(--line)}.mastin,main{width:min(calc(100% - 88px),1450px);margin:auto}.mastin{height:69px;display:flex;align-items:center;gap:58px}.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-1.2px;white-space:nowrap}.brand svg{color:#287154}.mast nav{display:flex;align-self:stretch;align-items:stretch;gap:29px}.mast nav button{position:relative;color:var(--muted);font-size:14px}.mast nav button[aria-current=page]{font-weight:700;color:var(--ink)}.mast nav button[aria-current=page]:after{content:"";position:absolute;height:3px;bottom:-1px;left:0;right:0;background:var(--ink)}.demotag{margin-left:auto;display:flex;align-items:center;gap:7px;font:11px var(--mono);color:var(--muted);white-space:nowrap}.demotag i{display:inline-block;border:1.5px solid var(--muted);width:8px;height:8px;border-radius:50%}main{padding:32px 0 48px}.pagehead{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}h1,h2,h3,p{margin:0}h1{font:normal clamp(42px,4.3vw,70px)/1.06 var(--serif);letter-spacing:-.055em}h2{font-size:20px;letter-spacing:-.065em;line-height:1.2;font-weight:650}.periodWrap{position:relative;display:inline-flex;align-items:center}.periodWrap svg{position:absolute;left:13px;pointer-events:none;color:var(--muted)}.periodWrap:after{content:"⌄";position:absolute;right:14px;top:7px;pointer-events:none;color:var(--muted)}select{appearance:none;background:var(--sheet);border:1px solid #c7cdbf;border-radius:7px;padding:9px 34px 9px 38px;cursor:pointer;font-size:13px;font-weight:600}.asof{color:var(--muted);font-size:13px}.metricrail{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0 16px;margin-bottom:21px}.metric{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding-left:clamp(20px,3.4vw,58px);border-left:1px solid var(--line);gap:2px}.metric:first-child{padding-left:0;border-left:none}.metric .lab{font-size:12px;font-weight:600;color:var(--muted);display:flex;gap:8px;align-items:center}.metric .lab svg{width:12px;height:12px;opacity:.64}.metric .v{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;min-height:46px}.metric strong{font-weight:500;font-size:clamp(32px,3.1vw,52px);letter-spacing:-.063em;line-height:1.22;font-variant-numeric:tabular-nums}.metric small{font-size:12px;color:var(--muted)}.metric:hover .lab{color:var(--ink);text-decoration:underline}.metric .pctchange{color:#6b5235}.maingrid{display:grid;grid-template-columns:minmax(0,1.44fr) minmax(0,1fr);gap:18px}.panel{min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--sheet);overflow:hidden}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.panelhead h2{font-size:21px}.eyelabel,.colhead{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}.flowPanel{background:#182e27;color:#f3f6ea;border-color:#182e27;display:flex;flex-direction:column}.flowPanel .panelhead,.trendPanel .panelhead{padding:20px 22px 0}.flowPanel .eyelabel{color:#c6d7c8}.flowbody{padding:5px 21px 0;flex:1;display:flex;align-items:center}.flowbody svg,.trendsvg svg{display:block;width:100%;overflow:visible}.flowbody svg{height:200px}.flowfoot{border-top:1px solid #43574d;display:flex;align-items:center;justify-content:space-between;color:#ccdccd;font:11px/1.3 var(--sans);min-height:39px;padding:7px 20px;gap:6px}.flowfoot .key{white-space:nowrap;display:flex;align-items:center;gap:6px}.hatchkey{display:inline-block;width:16px;height:9px;border:1px solid #b4c9b9;border-radius:2px;background:repeating-linear-gradient(135deg,#b4c9b9 0 1px,transparent 1px 4px)}#flowread{font-variant-numeric:tabular-nums;text-align:right}.flow-node,.ribbon,.trend-hit{cursor:pointer}.ribbon{transition:opacity .12s}.ribbon:hover .base,.ribbon:focus .base{stroke:white;stroke-width:1}.flow-node:hover text:first-of-type{text-decoration:underline}.charttext{font:11px var(--sans);fill:var(--muted)}.trendPanel{display:flex;flex-direction:column}.trendlegend{display:flex;gap:15px;align-items:center;padding:14px 22px 1px;font-size:11px;color:var(--muted)}.trendlegend span,.rowname .eyedot{display:inline-flex;gap:6px;align-items:center}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dot,var(--llm));flex-shrink:0}.dot.cloud{--dot:var(--cloud);border-radius:2px}.trendsvg{padding:0 13px 5px 10px}.trendsvg svg{height:179px}.trendfoot{margin-top:auto;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);align-items:center;font-size:11px;min-height:39px;padding:7px 20px;gap:5px}.trendfoot b{color:var(--ink);font-weight:600}.dashsample{display:inline-block;width:20px;border-top:2px dashed #78887d;vertical-align:middle;margin-right:5px}.bottomgrid{display:grid;grid-template-columns:minmax(0,1.44fr) minmax(0,1fr);gap:18px;margin-top:19px}.below{padding:19px 21px 13px}.seg{display:inline-flex;border:1px solid var(--line);background:#f1f1e9;border-radius:6px;padding:2px}.seg button{font-size:11px;line-height:1.5;padding:3px 9px;border-radius:4px;color:var(--muted)}.seg button[aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 0 0 1px #c5cdbf;font-weight:600}.tablelabels{display:flex;justify-content:space-between;gap:9px;margin:15px 19px 4px 0;font:10px var(--mono);color:var(--muted);letter-spacing:.05em;text-transform:uppercase}.drrow,.actrow{display:grid;width:100%;text-align:left;align-items:center;gap:10px;border-bottom:1px solid #e3e5da;min-height:40px}.drrow{grid-template-columns:minmax(90px,.95fr) minmax(45px,1fr) 80px 12px}.drrow:hover,.actrow:hover{background:#f3f4eb}.rowname{display:flex;align-items:center;gap:8px;min-width:0}.rowname b,.actrow b{font-size:13px;font-weight:600}.minibar{height:7px;border-radius:2px;background:#eeeee7;overflow:hidden}.minibar i{display:block;height:100%;border-radius:2px}.rowval{font:12px var(--mono);text-align:right;white-space:nowrap}.arr{color:var(--muted);font:17px var(--sans)}.smalllink{font-size:12px;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:5px}.smalllink:hover{text-decoration:underline}.belowfooter{margin-top:11px}.readylabel{display:flex;gap:5px;align-items:center;color:#166140;font:10px var(--mono);letter-spacing:.045em;text-transform:uppercase}.readylabel i{width:7px;height:7px;border-radius:50%;background:#2c8964}.actrow{grid-template-columns:1fr auto 12px}.actrow .actionvalue{font:12px var(--mono)}.actrow .actionnote{display:block;color:var(--muted);font-size:11px;padding-top:1px}.actrow{min-height:47px}.nextheads{margin-right:17px}.drawerframe{min-height:100%;padding:0 25px 30px}.drawertop{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:2;background:var(--sheet);padding:16px 0 12px;border-bottom:1px solid var(--line)}.drawertop button{display:flex;align-items:center;justify-content:center;gap:6px;height:32px;min-width:34px;padding:0 7px;border:1px solid var(--line);border-radius:5px;font-size:13px}.drawertop button:hover{background:#f0f0e8}dialog{border:none;border-left:1px solid #bcc6b9;background:var(--sheet);color:var(--ink);margin:0 0 0 auto;padding:0;position:fixed;inset:0;width:min(550px,100%);height:100dvh;max-width:100%;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;box-shadow:-8px 0 50px #1c302927}dialog::backdrop{background:#192b2460}body:has(dialog[open]){overflow:hidden}#crumb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted);padding:16px 0 7px}#crumb button{text-decoration:underline;text-underline-offset:3px}#detail{min-width:0}.special h2{font:normal 37px/1.07 var(--serif);letter-spacing:-.04em;margin:14px 0}.special h3{font-size:16px;margin:20px 0 6px}.special dl{margin:12px 0}.special dl div{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px}.special dt{color:var(--muted)}.special dd{margin:0;text-align:right}.special p{color:var(--muted);font-size:14px;line-height:1.5}.special .drrow{grid-template-columns:1fr auto 12px}.trend-hit:hover rect:first-child{fill:#879a7f;opacity:.09}
+@media(min-width:1600px){.flowbody svg{height:229px}.trendsvg svg{height:208px}}
+@media(max-width:1080px){.mastin,main{width:calc(100% - 48px)}.mastin{gap:38px}.maingrid,.bottomgrid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.flowPanel .panelhead,.trendPanel .panelhead{padding:16px 16px 0}.flowbody{padding:4px 12px 0}.below{padding:16px 15px 12px}.drrow{grid-template-columns:minmax(95px,1fr) minmax(30px,.6fr) 70px 10px}.trendlegend{padding-left:16px}}
+@media(max-width:780px){.mastin,main{width:calc(100% - 32px)}.mastin{gap:24px}.mast nav{gap:19px}.maingrid,.bottomgrid{grid-template-columns:minmax(0,1fr)}main{padding-top:22px}.metric{padding-left:15px}.metric strong{font-size:32px}.metric .v{display:block}.metric small{display:block;margin-top:1px}.panelhead h2{font-size:21px}.flowbody svg{height:210px}.trendsvg svg{height:175px}.flowPanel .panelhead,.trendPanel .panelhead{padding:18px 18px 0}.trendlegend{padding-left:18px}.bottomgrid,.maingrid{gap:14px}.bottomgrid{margin-top:14px}.drrow,.actrow{min-height:43px}}
+@media(max-width:540px){.mastin{height:auto;min-height:83px;display:grid;grid-template-columns:1fr auto;grid-template-rows:45px 35px;gap:0}.brand{font-size:19px;gap:7px}.brand svg{width:28px}.mast nav{grid-row:2;grid-column:1/-1;gap:25px}.mast nav button{font-size:13px}.demotag{font-size:10px;grid-row:1;grid-column:2}.pagehead{margin-bottom:16px}h1{font-size:44px}.periodWrap svg{width:13px;left:9px}select{font-size:11px;padding:8px 23px 8px 26px}.periodWrap:after{right:9px;top:5px}.metricrail{margin-bottom:14px;padding:12px 0}.metric{padding-left:8px;gap:3px}.metric .lab{font-size:10px;gap:3px}.metric .lab svg{width:9px;height:9px}.metric strong{font-size:clamp(22px,6.6vw,33px)}.metric small{font-size:10px}.metric .v{min-height:0}.flowbody{padding:0 10px}.flowbody svg{height:175px}.drawerframe{padding:0 16px 25px}.flowfoot,.trendfoot{padding:8px 14px;font-size:10px}.tablelabels{font-size:9px}.eyelabel{font-size:9px}.below{padding:16px 13px 12px}.drrow{grid-template-columns:minmax(105px,1fr) minmax(25px,.5fr) 66px 10px;gap:6px}.rowname b,.actrow b{font-size:12px}.rowval,.actrow .actionvalue{font-size:11px}.asof{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+.drill-heading{font-family:inherit;font-weight:620;letter-spacing:-.052em;font-size:clamp(28px,3.2vw,44px);line-height:1.06;margin:12px 0 24px;color:var(--ink);overflow-wrap:anywhere}
+.dd-caption,.dd-stat span,.dd-limit-label,.dd-footnote{font-size:10px;line-height:1.4;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:650}
+.dd-caption{display:flex;gap:8px;align-items:center;margin-top:5px}
+.dd-caption i,.dd-dot{width:8px;height:8px;background:var(--tone);border-radius:2px;display:inline-block;flex:none}
+.dd-stat{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:23px;border-bottom:1px solid var(--line);margin-bottom:3px}
+.dd-stat span,.dd-stat b,.dd-change small,.dd-change strong{display:block}
+.dd-stat b{font-size:clamp(32px,3.7vw,47px);font-weight:570;letter-spacing:-.06em;line-height:1.15;margin-top:4px;font-variant-numeric:tabular-nums}
+.dd-stat b.dd-band{font-size:clamp(31px,3.3vw,41px)}
+.dd-change{text-align:right;margin-bottom:5px;flex:none;font-variant-numeric:tabular-nums}
+.dd-change strong{font-size:18px;line-height:1.2}
+.dd-change small,.dd-note,.dd-row small,.dd-parent,.dd-facts dt{font-size:12px;line-height:1.45;color:var(--muted)}
+.dd-section{margin-top:26px}
+.dd-section h3,.dd-trend figcaption{margin:0 0 10px;font-size:14px;letter-spacing:-.016em;line-height:1.25;color:var(--ink);font-weight:680}
+.dd-row{display:grid;grid-template-columns:minmax(0,1fr) auto 14px;align-items:center;gap:10px;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;color:var(--ink);padding:13px 2px;width:100%;font:inherit;cursor:pointer}
+.dd-row:hover{background:rgba(112,110,111,.055)}
+.dd-row-name{display:flex;align-items:center;gap:8px}
+.dd-row-name strong{font-size:14px;line-height:1.3;font-weight:570;display:block}
+.dd-row small{display:block;margin-top:3px;font-size:11px}
+.dd-row-value{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dd-arrow{font-size:14px;color:var(--muted);text-align:right}
+.dd-split{height:8px;background:repeating-linear-gradient(135deg,transparent 0 3px,#aba9a6 3px 4px);overflow:hidden;border-radius:4px;margin:16px 0 4px}
+.dd-split i{background:var(--tone);display:block;height:100%}
+.dd-facts{margin:0}
+.dd-facts>div{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding:12px 0}
+.dd-facts dd{font-size:13px;line-height:1.45;font-weight:550;margin:0;text-align:right;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.dd-next{font-size:18px;line-height:1.35;letter-spacing:-.024em;margin:2px 0}
+.dd-trend{margin:20px 0 0}
+.dd-bars{display:flex;align-items:flex-end;gap:clamp(8px,1vw,16px);list-style:none;margin:16px 0 0;padding:0}
+.dd-bars li{flex:1;text-align:center;min-width:0}
+.dd-stick{display:flex;height:60px;align-items:flex-end;justify-content:center}
+.dd-stick i{width:78%;background:var(--tone);opacity:.43;border-radius:2px 2px 0 0}
+.dd-bars small{display:block;border-top:1px solid var(--line);padding-top:4px;font-size:10px;color:var(--muted)}
+.dd-selected .dd-stick i{opacity:1}
+.dd-selected small{color:var(--ink);font-weight:700}
+.dd-projected .dd-stick i{background:repeating-linear-gradient(135deg,transparent 0 3px,var(--tone) 3px 4px);border:1px dashed var(--tone);opacity:.7;box-sizing:border-box}
+.dd-note{text-align:right;margin-top:4px;font-size:10px}
+.dd-parent{margin:-15px 0 15px}
+.dd-quote{margin:0;border-left:3px solid var(--tone);padding:3px 0 3px 15px;font-size:17px;font-weight:465;line-height:1.5;letter-spacing:-.018em}
+.dd-footnote{border-top:1px solid var(--line);padding-top:12px;margin-top:25px;font-size:9px}
+.dd-limit-label{text-align:right;font-size:9px;margin-top:-2px}
+.dd-limit{display:grid;grid-template-columns:minmax(100px,1fr) 25% 34px;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:10px 0;font-size:12px}
+.dd-limit i{height:5px;background:var(--line);border-radius:2px}
+.dd-limit b{display:block;height:100%;border-radius:2px;background:var(--llm)}
+.dd-limit strong{text-align:right;font-variant-numeric:tabular-nums}
+
+.ar-root {--ar-mono:ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink);min-width:0}
+.ar-root * {box-sizing:border-box}
+.ar-root button {color:inherit;font:inherit;cursor:pointer}
+.ar-root button:focus-visible {outline:2px solid var(--ink);outline-offset:-2px}
+.ar-toolbar,.ar-filters,.ar-key,.ar-key span,.ar-status,.ar-stream {display:flex;align-items:center}
+.ar-toolbar {justify-content:space-between;gap:14px;flex-wrap:wrap;margin:4px 0 18px}
+.ar-subhead {font-size:14px;font-weight:600}
+.ar-filters {gap:2px;flex-wrap:wrap;border:1px solid var(--line);border-radius:7px;padding:3px}
+.ar-filter {background:transparent;border:0;border-radius:4px;padding:6px 12px;font-size:12px!important}
+.ar-filter[aria-pressed="true"] {background:var(--ink);color:var(--sheet,#fff)}
+.ar-filter[aria-pressed="false"]:hover {background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.ar-register,.ar-calendar {border-top:1px solid var(--ink)}
+.ar-llm {--ar-accent:var(--llm)}
+.ar-cloud {--ar-accent:var(--cloud)}
+.ar-columns,.ar-row {display:grid;grid-template-columns:minmax(180px,2.2fr) minmax(160px,1.2fr) minmax(100px,1fr) minmax(82px,.7fr) 55px 20px;align-items:center;column-gap:16px}
+.ar-columns,.ar-calendar-head {font:10px/1.3 var(--ar-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);padding:14px 10px;border-bottom:1px solid var(--line)}
+.ar-row,.ar-lane {border:0;border-bottom:1px solid var(--line);width:100%;background:transparent;text-align:left}
+.ar-row {padding:15px 10px}
+.ar-row[hidden] {display:none}
+.ar-row:hover,.ar-lane:hover {background:color-mix(in srgb,var(--ar-accent) 6%,transparent)}
+.ar-title,.ar-estimate {display:grid;gap:5px;min-width:0}
+.ar-title b,.ar-estimate b {font-size:14px;line-height:1.35;font-weight:600}
+.ar-title small {color:var(--ar-accent);font-size:12px}
+.ar-estimate b,.ar-week {font-variant-numeric:tabular-nums}
+.ar-range {display:block;position:relative;width:92px;max-width:90%;height:4px;background:color-mix(in srgb,var(--ink) 9%,transparent);border-radius:4px}
+.ar-range i {display:block;position:absolute;top:0;height:100%;border-radius:4px;background:var(--ar-accent);min-width:2px}
+.ar-owner,.ar-status,.ar-week,.ar-key {font-size:13px;line-height:1.45}
+.ar-status,.ar-key span {gap:8px}
+.ar-open {font-size:15px;color:var(--muted)}
+.ar-state {width:8px;height:8px;display:inline-block;flex:none;background:var(--ink);border:1.5px solid var(--ink);border-radius:50%}
+.ar-state-review {background:transparent}
+.ar-state-blocked {border-radius:1px;transform:rotate(45deg);background:repeating-linear-gradient(135deg,transparent 0 2px,var(--ink) 2px 3px)}
+.ar-key {display:flex;gap:16px;color:var(--muted)}
+.ar-calendar {--ar-lane-width:minmax(155px,32%)}
+.ar-calendar-head,.ar-lane {display:grid;grid-template-columns:var(--ar-lane-width) minmax(0,1fr);align-items:center;gap:10px;padding-left:10px;padding-right:10px}
+.ar-weeks,.ar-lane-track {display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.ar-weeks>span {text-align:center}
+.ar-stream {gap:8px;margin:0;padding:15px 10px 9px;color:var(--ar-accent);font-size:12px;line-height:1.3;font-weight:650}
+.ar-stream i {display:inline-block;width:14px;height:3px;background:currentColor}
+.ar-lane {min-height:49px}
+.ar-lane-name {font-size:14px;font-weight:550;line-height:1.3;padding:8px 0}
+.ar-lane-track {height:100%;min-height:43px;position:relative;align-self:stretch;align-items:center;background:linear-gradient(to right,transparent calc(50% - .5px),var(--line) calc(50% - .5px),var(--line) calc(50% + .5px),transparent calc(50% + .5px));background-size:calc(100% / 6) 100%}
+.ar-pin {z-index:1;justify-self:center;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--sheet,#fff)}
+.ar-pin .ar-state {width:13px;height:13px;border:2px solid var(--ar-accent);background:var(--ar-accent)}
+.ar-pin .ar-state-review {background:var(--sheet,#fff)}
+.ar-pin .ar-state-blocked {width:11px;height:11px;background:repeating-linear-gradient(135deg,transparent 0 2px,var(--ar-accent) 2px 3px)}
+.ar-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:850px) {
+ .ar-columns,.ar-row {grid-template-columns:minmax(130px,1.7fr) minmax(125px,1fr) minmax(85px,.8fr) 75px 45px 12px;gap:9px}
+}
+@media(max-width:640px) {
+ .ar-columns,.ar-row {grid-template-columns:minmax(105px,1.6fr) minmax(87px,1fr) minmax(50px,.62fr);gap:9px}
+ .ar-columns>span:nth-child(3),.ar-columns>span:nth-child(5),.ar-columns>span:nth-child(6),.ar-owner,.ar-week,.ar-open {display:none}
+ .ar-range {max-width:75px}
+ .ar-row,.ar-columns,.ar-lane,.ar-calendar-head {padding-left:1px;padding-right:1px}
+ .ar-title b,.ar-estimate b,.ar-lane-name {font-size:12.5px}
+ .ar-status,.ar-key {font-size:12px}.ar-status {gap:5px}
+ .ar-toolbar {gap:10px;margin-bottom:13px}.ar-filter {padding:6px 9px}
+ .ar-calendar {--ar-lane-width:minmax(105px,38%)}.ar-calendar-head,.ar-lane {gap:5px}.ar-stream {padding-left:1px}
+ .ar-key {gap:10px}.ar-pin {width:20px;height:20px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header class="mast"><div class="mastin">
+<a class="brand" href="#view=overview" aria-label="Spend atlas overview"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M3 20c5-1 6-11 13-11 6 0 8 8 15 6"/><path d="M3 15c5-1 6-11 13-11 6 0 8 8 15 6"/><path d="M3 25c5-1 6-11 13-11 6 0 8 8 15 6"/></g></svg><span>Spend atlas</span></a>
+<nav aria-label="Main navigation"><button data-view="overview">Overview</button><button data-view="actions">Actions</button><button data-view="roadmap">Roadmap</button></nav>
+<span class="demotag"><i></i>Synthetic data</span>
+</div></header>
+<main id="main" tabindex="-1"><div class="pagehead"><h1 id="pagetitle">Cloud spend</h1><div id="period"></div></div><div id="viewcontent"></div></main>
+<dialog id="drawer" aria-labelledby="drawer-title"><div class="drawerframe"><div class="drawertop"><button id="drawerback" aria-label="Back one level">← <span>Back</span></button><button id="drawerclose" aria-label="Close details"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m4 4 10 10m0-10L4 14"/></svg></button></div><nav id="crumb" aria-label="Drill path"></nav><div id="detail"></div></div></dialog>
+<script>const MODEL = {
+  months: ['Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'],
+  actual: 5,
+  pace: 6,
+  weekLabels: ['Jul 12–18', 'Jul 19–25'],
+  paceBasis: 'August projects 12 observed days across 31 days.',
+  categories: [
+    {
+      id: 'llm',
+      name: 'Inference',
+      drivers: [
+        {
+          id: 'catalog', name: 'Catalog matching', owner: 'Catalog team',
+          monthly: [34100, 38500, 49900, 63200, 92700, 147600, 141850],
+          assigned: [28700, 33100, 43300, 56800, 84100, 134800, 128700],
+          weeks: [32150, 39620],
+          evidence: {source: 'Match ledger', observation: 'Catalog refreshed its entire collection in July. Repeat items took the same processing path as new arrivals.'},
+          action: {id: 'P01', ticket: 'W-401', title: 'Skip unchanged items', low: 18450, high: 24600, status: 'Ready', owner: 'Catalog team', next: 'Replay one catalog refresh', week: 1,
+            evidence: {source: 'Refresh replay', observation: '15,375 unchanged items per month × $1.20–$1.60 avoidable cost per item.'}}
+        },
+        {
+          id: 'captions', name: 'Caption drafts', owner: 'Accessibility team',
+          monthly: [26500, 32900, 29800, 44600, 58300, 73400, 78950],
+          assigned: [20900, 26700, 23800, 36800, 48600, 61800, 66800],
+          weeks: [15740, 17280],
+          evidence: {source: 'Caption ledger', observation: 'Silent passages and spoken passages both enter the paid transcription queue.'},
+          action: {id: 'P02', ticket: 'W-403', title: 'Trim silent segments', low: 9150, high: 12200, status: 'Review', owner: 'Accessibility team', next: 'Score boundary accuracy', week: 2,
+            evidence: {source: 'Silence sample', observation: '61,000 silent minutes per month × $0.15–$0.20 per minute.'}}
+        },
+        {
+          id: 'inbox', name: 'Inbox triage', owner: 'Support tools',
+          monthly: [31700, 36800, 35100, 42800, 47900, 60500, 55900],
+          assigned: [22600, 27100, 25900, 32400, 37300, 48400, 45800],
+          weeks: [13680, 14930],
+          evidence: {source: 'Triage usage', observation: 'The classifier reads the full message thread again for each new reply.'},
+          action: {id: 'P03', ticket: 'W-409', title: 'Shorten reply context', low: 5400, high: 8100, status: 'Review', owner: 'Support tools', next: 'Compare triage accuracy', week: 3,
+            evidence: {source: 'Thread sample', observation: '27 million repeated input units per month × $0.20–$0.30 per thousand.'}}
+        },
+        {
+          id: 'search', name: 'Document search', owner: 'Search team',
+          monthly: [22800, 29300, 28700, 41400, 51700, 53600, 51050],
+          assigned: [14300, 19100, 19400, 28700, 36600, 38600, 37100],
+          weeks: [12320, 11690],
+          evidence: {source: 'Index ledger', observation: 'The index builder processes a document again after changes to display settings alone.'},
+          action: {id: 'P04', ticket: null, title: 'Filter cosmetic edits', low: 4320, high: 6480, status: 'Blocked', owner: null, next: 'Agree on searchable fields', week: 4,
+            evidence: {source: 'Index replay', observation: '54,000 cosmetic edits per month × $0.08–$0.12 per indexing pass.'}}
+        }
+      ]
+    },
+    {
+      id: 'cloud',
+      name: 'Infrastructure',
+      drivers: [
+        {
+          id: 'media', name: 'Media delivery', owner: 'Delivery team',
+          monthly: [104500, 109400, 106700, 118900, 124300, 128900, 139950],
+          assigned: [37600, 39900, 38700, 42600, 44800, 47700, 50400],
+          weeks: [28120, 30290],
+          evidence: {source: 'Delivery ledger', observation: 'Large thumbnails account for most transferred bytes on compact screens.'},
+          action: {id: 'P05', ticket: 'W-417', title: 'Serve smaller previews', low: 16650, high: 22200, status: 'Ready', owner: 'Delivery team', next: 'Compare preview fidelity', week: 1,
+            evidence: {source: 'Transfer sample', observation: '185,000 GB per month eligible for resizing × $0.09–$0.12 avoided per GB.'}}
+        },
+        {
+          id: 'render', name: 'Page rendering', owner: 'Web team',
+          monthly: [79300, 81700, 73300, 76900, 78500, 74200, 75800],
+          assigned: [27700, 30200, 27500, 30100, 31200, 29700, 31200],
+          weeks: [17480, 16720],
+          evidence: {source: 'Render ledger', observation: 'Pages render again for tracking parameters that leave the visible page unchanged.'},
+          action: {id: 'P06', ticket: 'W-419', title: 'Normalize page keys', low: 8050, high: 11270, status: 'Review', owner: 'Cache operations', next: 'Audit page variants', week: 2,
+            evidence: {source: 'Variant replay', observation: '805,000 duplicate renders per month × $0.010–$0.014 per render.'}}
+        },
+        {
+          id: 'lookup', name: 'Search index', owner: 'Search team',
+          monthly: [47600, 49400, 52200, 56700, 60100, 62900, 65400],
+          assigned: [23500, 24700, 25900, 27900, 29800, 31800, 33000],
+          weeks: [13890, 14540],
+          evidence: {source: 'Index inventory', observation: 'Archived collections retain the same number of searchable replicas as active collections.'},
+          action: {id: 'P07', ticket: 'W-427', title: 'Compact archive replicas', low: 6200, high: 9300, status: 'Blocked', owner: 'Search team', next: 'Set archive latency target', week: 5,
+            evidence: {source: 'Replica inventory', observation: '31 removable replica-months × $200–$300 per replica-month.'}}
+        },
+        {
+          id: 'events', name: 'Event delivery', owner: 'Messaging team',
+          monthly: [44800, 43100, 43500, 46200, 45400, 43900, 42300],
+          assigned: [11400, 11200, 11700, 12900, 12800, 12800, 12600],
+          weeks: [10420, 9620],
+          evidence: {source: 'Delivery receipts', observation: 'Retired subscribers still receive billable delivery retries.'},
+          action: {id: 'P08', ticket: 'W-431', title: 'Retire stale subscriptions', low: 3120, high: 4680, status: 'Ready', owner: 'Messaging team', next: 'Confirm subscriber removals', week: 3,
+            evidence: {source: 'Retry receipts', observation: '780,000 redundant retries per month × $0.004–$0.006 per retry.'}}
+        }
+      ]
+    }
+  ],
+  guardrail: {
+    period: 'July', metric: 'Peak daily use', unit: 'accounts',
+    bands: [{label: 'Below 80% of limit', count: 198}, {label: '80–100% of limit', count: 27}, {label: 'Over limit', count: 11}]
+  }
+};
+
+const allDrivers = MODEL.categories.flatMap(cat => cat.drivers.map(d => ({cat,d})));
+const category = id => MODEL.categories.find(c => c.id === id);
+const sum = items => items.reduce((a,b) => a+b,0);
+const fullMoney = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+const money = n => Math.abs(n)<1000 ? fullMoney(n) : '$'+(n/1000).toLocaleString('en-US',{maximumFractionDigits:1})+'k';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const openAttr = (type,id,scope='all') => `data-open="${esc(type)}" data-id="${esc(id)}" data-scope="${esc(scope)}"`;
+const totals = (field,m,drivers=allDrivers.map(r=>r.d)) => sum(drivers.map(d=>d[field][m]));
+const monthNames = ['February','March','April','May','June','July','August'];
+const monthLabel = m => MODEL.months[m] + (m === MODEL.pace ? ' pace' : ' actual');
+const signed = n => (n<0?'−':n>0?'+':'') + money(Math.abs(n));
+const pct = (v,total) => total ? (100*v/total).toFixed(1).replace(/\.0$/,'')+'%' : '—';
+const arrow = '<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12 12 4M4 4h8v8"/></svg>';
+const rightMark = '<span class="arr" aria-hidden="true">›</span>';
+const calendarIcon='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2.3" y="3.7" width="11.4" height="10.1" rx="1.8"/><path d="M5.1 2v3.4M10.9 2v3.4M2.6 7.1h10.8"/></svg>';
+let state,rankMode='change',expanded=false,returnNode;
+const $ = id => document.getElementById(id);
+const displayCat = c => c.id==='llm'?'LLM inference':c.name;
+function validRoute(t,id,scope){
+  if(!['all','llm','cloud'].includes(scope))return false;
+  if(t==='team')return !!detailTeamName(id);
+  if(t==='scope')return id==='total';
+  if(t==='change')return id==='monthly';
+  if(t==='category')return !!category(id);
+  if(t==='ownership')return ['assigned','unknown'].includes(id);
+  const row=detailFind(id);
+  return !!row && (scope==='all'||scope===row.cat.id) && (t==='evidence'||t==='driver'&&row.d.id===id||t==='action'&&row.a.id===id);
+}
+function readState(){
+  const p=new URLSearchParams(location.hash.slice(1)),m=MODEL.months.indexOf(p.get('period'));
+  const view=['actions','roadmap'].includes(p.get('view'))?p.get('view'):'overview';
+  const trail=[];
+  for(const route of (p.get('path')||'').split('/').filter(Boolean).slice(0,14)){
+    const [t,id,sc='all']=route.split(':');
+    if(!validRoute(t,id,sc))break;
+    trail.push([t,id,sc]);
+  }
+  return {view,m:m<0?MODEL.actual:m,trail};
+}
+function navigate(next,replace=false){
+  const p=new URLSearchParams({view:next.view,period:MODEL.months[next.m]});
+  if(next.trail.length)p.set('path',next.trail.map(r=>r.join(':')).join('/'));
+  history[replace?'replaceState':'pushState']({},'','#'+p);
+  update();
+}
+function drill(type,id,scope='all'){
+  if(!state.trail.length)returnNode=document.activeElement;
+  if(validRoute(type,id,scope))navigate({...state,trail:[...state.trail,[type,id,scope]]});
+}
+function breadcrumbName([type,id]){
+  if(type==='category')return displayCat(category(id));
+  if(type==='ownership')return id==='assigned'?'Assigned':'Unassigned';
+  if(type==='team')return detailTeamName(id);
+  if(type==='scope')return 'Spend scope';
+  if(type==='change')return 'Monthly change';
+  const {d,a}=detailFind(id);
+  return type==='action'?a.title:type==='driver'?d.name:(a.id===id?a.evidence:d.evidence).source;
+}
+function renderSpecial(type,m){
+  if(type==='scope'){
+    const rows=MODEL.categories.map(c=>`<button class="drrow" ${openAttr('category',c.id)}><span>${esc(displayCat(c))}</span><b>${fullMoney(totals('monthly',m,c.drivers))}</b>${rightMark}</button>`).join('');
+    return `<section class="special"><h2 class="drill-heading">Spend scope</h2><h3>${monthLabel(m)} · USD</h3>${rows}<dl><div><dt>Portfolio</dt><dd>${fullMoney(totals('monthly',m))}</dd></div></dl><h3>Basis</h3><p>Inference covers model usage. Infrastructure covers the remaining hosting and delivery charges. Each charge belongs to one category. Ownership is the portion of billed spend allocated to a team.</p><h3>August pace</h3><p>${esc(MODEL.paceBasis)} The same projection applies to allocated and unallocated spend.</p></section>`;
+  }
+  const rows=allDrivers.map(r=>({...r,change:m?r.d.monthly[m]-r.d.monthly[m-1]:0})).sort((a,b)=>b.change-a.change);
+  return `<section class="special"><h2 class="drill-heading">Monthly change</h2>${m?`<h3>${monthLabel(m)} vs ${monthLabel(m-1)}</h3>${rows.map(r=>`<button class="drrow" ${openAttr('driver',r.d.id,r.cat.id)}><span>${esc(r.d.name)}</span><b>${signed(r.change)}</b>${rightMark}</button>`).join('')}<dl><div><dt>Net change</dt><dd>${signed(totals('monthly',m)-totals('monthly',m-1))}</dd></div></dl>`:`<p>February is the first month in this series.</p>`}</section>`;
+}
+function updateDrawer(){
+  const dialog=$('drawer'), trail=state.trail;
+  if(!trail.length){if(dialog.open){dialog.close();if(returnNode?.isConnected)returnNode.focus({preventScroll:true});else document.querySelector('.mast [aria-current=page]')?.focus({preventScroll:true});}return}
+  const [type,id,scope]=trail.at(-1);
+  $('detail').innerHTML=['scope','change'].includes(type)?renderSpecial(type,state.m):detailContent(type,id,scope,state.m);
+  $('detail').querySelector('h2').id='drawer-title';
+  const viewname={overview:'Overview',actions:'Actions',roadmap:'Roadmap'}[state.view];
+  $('crumb').innerHTML=`<button data-depth="0">${viewname}</button>`+trail.map((r,i)=>`<span aria-hidden="true">/</span>${i===trail.length-1?`<span aria-current="page">${esc(breadcrumbName(r))}</span>`:`<button data-depth="${i+1}">${esc(breadcrumbName(r))}</button>`}`).join('');
+  if(!dialog.open)dialog.showModal();
+  dialog.scrollTo(0,0);
+  const title=$('drawer-title');title.tabIndex=-1;title.focus({preventScroll:true});
+}
+let lastMain='',lastRenderedHash=null;
+function update(){
+  if(lastRenderedHash===location.hash)return;
+  lastRenderedHash=location.hash;
+  state=readState();
+  const key=state.view+'|'+state.m;
+  if(lastMain!==key){
+    if(lastMain && !lastMain.startsWith(state.view+'|')){window.scrollTo(0,0);returnNode=null}
+    $('pagetitle').textContent={overview:'Cloud spend',actions:'Action register',roadmap:'Roadmap'}[state.view];
+    document.title=$('pagetitle').textContent+' · Spend atlas';
+    document.querySelectorAll('.mast [data-view]').forEach(b=>{if(b.dataset.view===state.view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+    $('period').innerHTML=state.view==='overview'?`<label class="periodWrap">${calendarIcon}<select id="monthpick" aria-label="Reporting period">${monthNames.map((n,i)=>`<option value="${i}" ${i===state.m?'selected':''}>${n} ${i===MODEL.pace?'pace':'actual'}</option>`).join('')}</select></label>`:'';
+    $('viewcontent').innerHTML=state.view==='overview'?overview(state.m):actionView(state.view);
+    if(state.view==='overview'){renderRanking();renderCharts();}
+    lastMain=key;
+  }
+  updateDrawer();
+}
+function metric(label,value,note,type,id,style=''){
+  return `<button class="metric" ${openAttr(type,id)}><span class="lab">${label}${arrow}</span><span class="v"><strong>${value}</strong><small class="${style}">${note}</small></span></button>`;
+}
+function overview(m){
+  const total=totals('monthly',m), prior=m?totals('monthly',m-1):0,change=total-prior, unknown=total-totals('assigned',m);
+  const categoryGap=totals('monthly',m,category('llm').drivers)-totals('monthly',m,category('cloud').drivers);
+  const ready=allDrivers.filter(r=>r.d.action.status==='Ready').sort((a,b)=>b.d.action.low-a.d.action.low);
+  return `<div class="metricrail">${metric(m===MODEL.pace?'Projected spend':'Total spend',money(total),monthLabel(m),'scope','total')}${metric(m===MODEL.pace?'Pace vs last month':'Monthly change',m?signed(change):'—',m?`${change>0?'+':''}${pct(change,prior)} vs ${MODEL.months[m-1]}`:'First month','change','monthly','pctchange')}${metric('Unassigned spend',money(unknown),pct(unknown,total)+' of spend','ownership','unknown')}</div>
+  <div class="maingrid"><section class="panel flowPanel" aria-labelledby="flowtitle"><div class="panelhead"><h2 id="flowtitle">Ownership flow</h2><span class="eyelabel">${monthLabel(m)}</span></div><div id="flowsvg" class="flowbody"></div><div class="flowfoot"><span class="key"><i class="hatchkey"></i>Unassigned</span><span id="flowread">Select a flow to inspect <b aria-hidden="true">↗</b></span></div></section>
+  <section class="panel trendPanel" aria-labelledby="trendtitle"><div class="panelhead"><h2 id="trendtitle">Spend trend</h2><span class="eyelabel">USD / month</span></div><div class="trendlegend"><span><i class="dot"></i>LLM inference</span><span><i class="dot cloud"></i>Infrastructure</span></div><div id="trendsvg" class="trendsvg"></div><div class="trendfoot"><span><i class="dashsample"></i>Projected pace</span><span>${categoryGap===0?'Equal spend':(categoryGap>0?'Inference':'Infrastructure')+' ahead'} <b>${categoryGap===0?'':money(Math.abs(categoryGap))}</b></span></div></section></div>
+  <div class="bottomgrid"><section class="panel below"><div class="panelhead"><h2>Cost drivers</h2><div class="seg" role="group" aria-label="Rank drivers by"><button data-rank="change" ${m===0?'disabled':''} aria-pressed="false">Change</button><button data-rank="spend" aria-pressed="false">Spend</button></div></div><div id="ranklist"></div></section>
+  <section class="panel below"><div class="panelhead"><h2>Next decisions</h2><span class="readylabel"><i></i>Ready</span></div><div class="tablelabels nextheads"><span>July close</span><span>Est. savings / mo</span></div>${ready.map(({cat,d})=>`<button class="actrow" ${openAttr('action',d.action.id,cat.id)}><span><b>${esc(d.action.title)}</b><small class="actionnote">${esc(d.action.owner)}</small></span><span class="actionvalue">${money(d.action.low)}–${money(d.action.high)}</span>${rightMark}</button>`).join('')}<div class="belowfooter"><button class="smalllink" data-view="actions">All actions <span aria-hidden="true">→</span></button></div></section></div>`;
+}
+function renderRanking(){
+  const m=state.m,mode=m===0?'spend':rankMode;
+  document.querySelectorAll('[data-rank]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rank===mode)));
+  const rows=allDrivers.map(({cat,d})=>({cat,d,value:mode==='spend'?d.monthly[m]:d.monthly[m]-d.monthly[m-1]})).sort((a,b)=>Math.abs(b.value)-Math.abs(a.value));
+  const max=Math.max(...rows.map(d=>Math.abs(d.value)),1);
+  $('ranklist').innerHTML=`<div class="tablelabels"><span>${mode==='spend'?'By amount':'By absolute change'}</span><span>${mode==='spend'?monthLabel(m):MODEL.months[m]+' vs '+MODEL.months[m-1]}</span></div>`+rows.slice(0,expanded?rows.length:4).map(({cat,d,value})=>`<button class="drrow" ${openAttr('driver',d.id,cat.id)}><span class="rowname"><i class="dot ${cat.id}" aria-label="${esc(displayCat(cat))}"></i><b>${esc(d.name)}</b></span><span class="minibar" aria-hidden="true"><i style="width:${100*Math.abs(value)/max}%;background:var(--${cat.id})"></i></span><span class="rowval">${mode==='spend'?money(value):signed(value)}</span>${rightMark}</button>`).join('')+`<div class="belowfooter"><button class="smalllink" data-expand aria-expanded="${expanded}">${expanded?'Show fewer':'All '+rows.length+' drivers'} <span aria-hidden="true">${expanded?'↑':'↓'}</span></button></div>`;
+}
+function dispatch(target){
+  if(target.hasAttribute('data-open')){drill(target.dataset.open,target.dataset.id,target.dataset.scope);return}
+  if(target.hasAttribute('data-depth')){navigate({...state,trail:state.trail.slice(0,+target.dataset.depth)});return}
+  if(target.hasAttribute('data-month')){navigate({...state,m:+target.dataset.month,trail:[]});document.querySelector(`[data-month="${state.m}"]`)?.focus({preventScroll:true});return}
+  if(target.hasAttribute('data-view')){navigate({...state,view:target.dataset.view,trail:[]});return}
+  if(target.hasAttribute('data-rank')){rankMode=target.dataset.rank;renderRanking();return}
+  if(target.hasAttribute('data-expand')){expanded=!expanded;renderRanking();document.querySelector('[data-expand]').focus({preventScroll:true});}
+}
+document.addEventListener('click',event=>{const t=event.target.closest('[data-open],[data-depth],[data-month],[data-view],[data-rank],[data-expand]');if(t)dispatch(t);});
+document.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('svg [role="button"]')){event.preventDefault();dispatch(event.target);}});
+document.addEventListener('change',e=>{if(e.target.id==='monthpick'){navigate({...state,m:+e.target.value,trail:[]});$('monthpick').focus({preventScroll:true})}});
+$('drawerback').addEventListener('click',()=>navigate({...state,trail:state.trail.slice(0,-1)}));
+$('drawerclose').addEventListener('click',()=>navigate({...state,trail:[]}));
+$('drawer').addEventListener('cancel',e=>{e.preventDefault();navigate({...state,trail:[]})});
+$('drawer').addEventListener('click',e=>{if(e.target===$('drawer')&&e.clientX<$('drawer').getBoundingClientRect().left)navigate({...state,trail:[]})});
+window.addEventListener('popstate',update);
+window.addEventListener('hashchange',update);
+
+
+function actionView(view) {
+  const rows = MODEL.categories.flatMap(category =>
+    category.drivers.map(driver => ({ category, action: driver.action }))
+  );
+  const statusDot = status => '<i aria-hidden="true" class="ar-state ar-state-' + esc(status.toLowerCase()) + '"></i>';
+  if (view === 'roadmap') {
+    const legend = ['Ready', 'Review', 'Blocked'].map(status =>
+      '<span>' + statusDot(status) + esc(status) + '</span>'
+    ).join('');
+    const tracks = MODEL.categories.map(category => {
+      const actions = rows.filter(row => row.category.id === category.id)
+        .map(row => row.action).sort((a, b) => a.week - b.week || a.title.localeCompare(b.title));
+      const lanes = actions.map(action => {
+        const week = Number(action.week);
+        return `<button class="ar-lane" ${openAttr('action', action.id, category.id)}
+          aria-label="${esc(action.title)}, week ${week}, ${esc(action.status)}">
+          <span class="ar-lane-name">${esc(action.title)}</span>
+          <span class="ar-lane-track" aria-hidden="true"><span class="ar-pin" style="grid-column:${week}">
+            ${statusDot(action.status)}
+          </span></span>
+        </button>`;
+      }).join('');
+      return `<section class="ar-block ar-${esc(category.id)}">
+        <h3 class="ar-stream"><i aria-hidden="true"></i>${esc(category.name)}</h3>${lanes}</section>`;
+    }).join('');
+    const ticks = Array.from({length: 6}, (_, i) => `<span>W${i + 1}</span>`).join('');
+    return `<section class="ar-root"><div class="ar-toolbar"><div class="ar-subhead">After July close</div>
+      <div class="ar-key" aria-label="Milestone status">${legend}</div></div>
+      <div class="ar-calendar"><div class="ar-calendar-head"><span>Scheduled review</span>
+      <span class="ar-weeks">${ticks}</span></div>${tracks}</div></section>`;
+  }
+  const peak = Math.max(...rows.map(row => row.action.high), 1);
+  const filters = ['All', 'Ready', 'Review', 'Blocked'].map(status =>
+    `<button type="button" class="ar-filter" aria-pressed="${status === 'All'}" data-ar-filter="${status}">${status}</button>`
+  ).join('');
+  const items = rows.sort((a,b) => b.action.high - a.action.high || a.action.title.localeCompare(b.action.title)).map(({category,action}) => {
+    const rangeStart = 100 * action.low / peak;
+    const rangeWidth = 100 * (action.high - action.low) / peak;
+    return `<button type="button" class="ar-row ar-${esc(category.id)}" data-ar-status="${esc(action.status)}"
+      ${openAttr('action', action.id, category.id)}>
+      <span class="ar-title"><b>${esc(action.title)}</b><small>${esc(category.name)}</small></span>
+      <span class="ar-estimate"><b>${money(action.low)}–${money(action.high)}</b>
+        <span class="ar-range" aria-hidden="true"><i style="left:${rangeStart}%;width:${rangeWidth}%"></i></span></span>
+      <span class="ar-owner">${esc(action.owner || 'Unassigned')}</span>
+      <span class="ar-status">${statusDot(action.status)}${esc(action.status)}</span>
+      <span class="ar-week">W${Number(action.week)}</span><span class="ar-open" aria-hidden="true">↗</span>
+      </button>`;
+  }).join('');
+  return `<section class="ar-root"><div class="ar-toolbar"><div class="ar-subhead">July close</div>
+    <div class="ar-filters" role="group" aria-label="Filter actions by status">${filters}</div></div>
+    <div class="ar-register"><div class="ar-columns" aria-hidden="true"><span>Action</span><span>Est. savings / mo ↓</span>
+    <span>Owner</span><span>Status</span><span>Review</span><span></span></div>${items}</div>
+    <span class="ar-sr" aria-live="polite" data-ar-count></span></section>`;
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('[data-ar-filter]');
+  if (!button) return;
+  const panel = button.closest('.ar-root');
+  const status = button.dataset.arFilter;
+  for (const filter of panel.querySelectorAll('[data-ar-filter]')) {
+    filter.setAttribute('aria-pressed', String(filter === button));
+  }
+  let visible = 0;
+  for (const row of panel.querySelectorAll('[data-ar-status]')) {
+    row.hidden = status !== 'All' && row.dataset.arStatus !== status;
+    if (!row.hidden) visible++;
+  }
+  panel.querySelector('[data-ar-count]').textContent = visible + (visible === 1 ? ' action' : ' actions') + ' shown';
+});
+
+// Detail views use the same period and ownership measures as the map.
+function detailPeriod(m) {
+  return MODEL.months[m] + (m === MODEL.pace ? ' pace' : ' actual');
+}
+
+function detailPair(v, previous) {
+  if (!previous) return '—';
+  const pct = (v - previous) / previous * 100;
+  return (pct > 0 ? '+' : pct < 0 ? '−' : '') + Math.abs(pct).toFixed(1).replace(/\.0$/, '') + '%';
+}
+
+function detailTone(cat) {
+  return cat.id === 'llm' ? 'var(--llm)' : 'var(--cloud)';
+}
+
+function detailCaption(txt, cat) {
+  return '<div class="dd-caption">' + (cat ? '<i style="--tone:' + detailTone(cat) + '"></i>' : '') + esc(txt) + '</div>';
+}
+
+function detailTitle(txt) {
+  return '<h2 class="drill-heading">' + esc(txt) + '</h2>';
+}
+
+function detailSection(title, html) {
+  return '<section class="dd-section"><h3>' + esc(title) + '</h3>' + html + '</section>';
+}
+
+function detailRow(type, id, scope, label, value, sub = '', tone = '') {
+  const dot = tone ? '<i class="dd-dot" style="--tone:' + tone + '"></i>' : '';
+  return '<button type="button" class="dd-row" ' + openAttr(type, id, scope) + '><span class="dd-row-name">' + dot +
+    '<span><strong>' + esc(label) + '</strong>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</span></span>' +
+    '<span class="dd-row-value">' + esc(value) + '</span><span class="dd-arrow" aria-hidden="true">↗</span></button>';
+}
+
+function detailStat(m, monthly) {
+  const current = monthly[m];
+  const delta = m ? '<div class="dd-change"><strong>' + detailPair(current, monthly[m - 1]) + '</strong><small>vs ' +
+    esc(detailPeriod(m - 1)) + '</small></div>' : '';
+  return '<div class="dd-stat"><div><span>' + esc(detailPeriod(m)) + '</span><b title="' + fullMoney(current) +
+    '">' + money(current) + '</b></div>' + delta + '</div>';
+}
+
+function detailTrend(monthly, selected, cat) {
+  const max = Math.max(...monthly, 1);
+  return '<figure class="dd-trend"><figcaption>Monthly spend</figcaption><ol class="dd-bars" style="--tone:' +
+    detailTone(cat) + '">' + monthly.map((n, i) => {
+      const label = detailPeriod(i) + ' · ' + fullMoney(n);
+      const flag = i === MODEL.pace ? ' dd-projected' : '';
+      return '<li class="' + (i === selected ? 'dd-selected' : '') + flag + '" aria-label="' + esc(label) +
+        '" title="' + esc(label) + '"><div class="dd-stick"><i style="height:' + (100 * n / max) +
+        '%"></i></div><small>' + esc(MODEL.months[i]) + (i === MODEL.pace ? '*' : '') + '</small></li>';
+    }).join('') + '</ol><div class="dd-note">* ' + esc(MODEL.months[MODEL.pace]) + ' pace</div></figure>';
+}
+
+function detailOwnerRows(drivers, scope, m) {
+  const total = sum(drivers.map(d => d.monthly[m]));
+  const assigned = sum(drivers.map(d => d.assigned[m]));
+  const share = total ? 100 * assigned / total : 0;
+  const tone = scope === 'all' ? 'var(--ink)' : detailTone(category(scope));
+  return '<div class="dd-split" aria-hidden="true"><i style="width:' + share + '%;--tone:' + tone + '"></i></div>' +
+    detailRow('ownership','assigned',scope,'Assigned',money(assigned),total ? Math.round(share) + '% of spend' : '') +
+    detailRow('ownership','unknown',scope,'Unassigned',money(total - assigned));
+}
+
+function detailGroup(cat, m) {
+  const list = cat.drivers;
+  const monthly = MODEL.months.map((_, i) => sum(list.map(d => d.monthly[i])));
+  const drivers = [...list].sort((a,b) => b.monthly[m] - a.monthly[m]);
+  return detailCaption('Spend category', cat) + detailTitle(cat.name) + detailStat(m,monthly) +
+    detailSection('Cost drivers', drivers.map(d => detailRow('driver', d.id, cat.id, d.name, money(d.monthly[m]), '', detailTone(cat))).join('')) +
+    detailSection('Cost ownership', detailOwnerRows(list,cat.id,m)) +
+    (cat.id === 'llm' ? detailLimitBands() : '');
+}
+
+function detailLimitBands() {
+  const {period,metric,unit,bands} = MODEL.guardrail;
+  const max = Math.max(...bands.map(b => b.count),1);
+  const rows = bands.map(b => '<div class="dd-limit"><span>' + esc(b.label) + '</span><i><b style="width:' +
+    (100 * b.count / max) + '%"></b></i><strong>' + esc(String(b.count)) + '</strong></div>').join('');
+  return detailSection(metric + ' · ' + period, '<div class="dd-limit-label">' + esc(unit) + '</div>' + rows);
+}
+
+function detailTeamSlug(name) {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+}
+
+function detailTeamName(id) {
+  const match = MODEL.categories.flatMap(c => c.drivers).find(d => detailTeamSlug(d.owner) === id);
+  return match ? match.owner : '';
+}
+
+function detailAssignedTeams(rows, scope) {
+  const teams = new Map();
+  for (const {driver,value} of rows) teams.set(driver.owner, (teams.get(driver.owner) || 0) + value);
+  const ranked = [...teams].sort((a,b) => b[1] - a[1]);
+  return detailSection('Assigned teams', ranked.map(([owner,amount]) =>
+    detailRow('team',detailTeamSlug(owner),scope,owner,money(amount))).join(''));
+}
+
+function detailTeam(id, scope, m) {
+  const name = detailTeamName(id);
+  const cats = scope === 'all' ? MODEL.categories : [category(scope)];
+  const rows = cats.flatMap(cat => cat.drivers.filter(d => d.owner === name).map(d => ({cat, d})));
+  if (!rows.length) return detailTitle('Team unavailable');
+  const monthly = MODEL.months.map((_,i) => sum(rows.map(({d}) => d.assigned[i])));
+  rows.sort((a,b) => b.d.assigned[m] - a.d.assigned[m]);
+  return detailCaption((scope === 'all' ? 'Portfolio' : cats[0].name) + ' / Assigned spend', scope === 'all' ? null : cats[0]) +
+    detailTitle(name) + detailStat(m, monthly) + detailSection('Assigned spend by driver', rows.map(({cat,d}) =>
+    detailRow('driver',d.id,cat.id,d.name,money(d.assigned[m]),cat.name,detailTone(cat))).join(''));
+}
+
+function detailOwnership(id, scope, m) {
+  const cats = scope === 'all' ? MODEL.categories : [category(scope)];
+  const rows = cats.flatMap(cat => cat.drivers.map(driver => ({cat, driver,
+    value: id === 'assigned' ? driver.assigned[m] : driver.monthly[m] - driver.assigned[m]}))).sort((a,b) => b.value - a.value);
+  const total = sum(rows.map(row => row.value));
+  const totalInScope = sum(rows.map(row => row.driver.monthly[m]));
+  const label = id === 'assigned' ? 'Assigned spend' : 'Unassigned spend';
+  return detailCaption(scope === 'all' ? 'Portfolio ownership' : cats[0].name + ' ownership', scope === 'all' ? null : cats[0]) +
+    detailTitle(label) + '<div class="dd-stat"><div><span>' + esc(detailPeriod(m)) + '</span><b title="' + fullMoney(total) +
+    '">' + money(total) + '</b></div><div class="dd-change"><strong>' + (totalInScope ? Math.round(total / totalInScope * 100) + '%' : '—') +
+    '</strong><small>of ' + (scope === 'all' ? 'portfolio' : 'category') + '</small></div></div>' +
+    (id === 'assigned' ? detailAssignedTeams(rows,scope) : detailSection(label + ' by driver', rows.map(({cat, driver, value}) =>
+      detailRow('driver',driver.id,cat.id,driver.name,money(value),cat.name,detailTone(cat))).join('')));
+}
+
+function detailFind(id) {
+  for (const cat of MODEL.categories) {
+    const driver = cat.drivers.find(d => d.id === id || d.action.id === id);
+    if (driver) return {cat, d:driver, a:driver.action};
+  }
+}
+
+function detailFacts(rows) {
+  return '<dl class="dd-facts">' + rows.map(([name, val]) => '<div><dt>' + esc(name) + '</dt><dd>' + esc(val) + '</dd></div>').join('') + '</dl>';
+}
+
+function detailBand(a) {
+  return money(a.low) + '–' + money(a.high);
+}
+
+function detailDriver(cat, d, a, m) {
+  const assigned = d.assigned[m];
+  const unassigned = d.monthly[m] - assigned;
+  const weekValues = MODEL.weekLabels.map((label, i) => [label,fullMoney(d.weeks[i])]);
+  return detailCaption(cat.name + ' / Cost driver', cat) + detailTitle(d.name) + detailStat(m, d.monthly) +
+    detailTrend(d.monthly,m,cat) +
+    detailSection('Cost ownership', detailFacts([['Driver steward',d.owner],['Assigned',fullMoney(assigned)],['Unassigned',fullMoney(unassigned)]])) +
+    detailSection('Proposed action · '+MODEL.months[MODEL.actual]+' review', detailRow('action',a.id,cat.id,a.title,detailBand(a) + '/mo',a.status)) +
+    detailSection('Weekly spend · '+MODEL.months[MODEL.actual],detailFacts([...weekValues,['Week over week', detailPair(d.weeks[1], d.weeks[0])]])) +
+    detailSection('Evidence',detailRow('evidence',d.id,cat.id,d.evidence.source,'','Measurement basis'));
+}
+
+function detailWorkRef(d) {
+  return d.action.ticket || 'No work item';
+}
+
+function detailAction(cat, d, a) {
+  return detailCaption(cat.name + ' / ' + d.name, cat) + detailTitle(a.title) +
+    '<div class="dd-stat"><div><span>Estimated monthly savings</span><b class="dd-band">' + detailBand(a) +
+    '</b></div></div>' +
+    detailFacts([['Work item', detailWorkRef(d)], ['Status', a.status], ['Action owner', a.owner || 'Unassigned'],
+      ['Review cycle',MODEL.months[MODEL.actual] + ' close'], ['Milestone','Week ' + a.week + ' after close']]) +
+    detailSection('Next decision','<p class="dd-next">' + esc(a.next) + '</p>') +
+    detailSection('Estimate basis',detailRow('evidence',a.id,cat.id,a.evidence.source,'','Assumptions & observation'));
+}
+
+function detailEvidence(cat, d, a, isAction, m) {
+  const ev = isAction ? a.evidence : d.evidence;
+  const displayed = isAction ? [['Work item',detailWorkRef(d)],['Estimated savings',fullMoney(a.low) + '–' + fullMoney(a.high) + '/mo'],['Review cycle',MODEL.months[MODEL.actual] + ' close']] :
+    [['Period',detailPeriod(m)], ['Driver spend',fullMoney(d.monthly[m])],['Assigned',fullMoney(d.assigned[m])],['Unassigned',fullMoney(d.monthly[m] - d.assigned[m])]];
+  return detailCaption((isAction ? 'Estimate' : 'Driver') + ' evidence',cat) + detailTitle(ev.source) +
+    '<p class="dd-parent">' + esc(isAction ? a.title : d.name) + '</p>' +
+    detailSection('Observation · ' + MODEL.months[MODEL.actual] + ' review','<blockquote class="dd-quote" style="--tone:' + detailTone(cat) + '">' + esc(ev.observation) + '</blockquote>') +
+    detailSection(isAction ? 'Estimate record' : 'Cost record',detailFacts(displayed)) +
+    (isAction ? '' : detailSection('Allocation basis','<p>' + esc(cat.id === 'llm' ?
+      'Usage with a team-linked credential is assigned to ' + d.owner + ', while usage on unlinked shared credentials stays unassigned.' :
+      'Charges tagged to ' + d.owner + ' are assigned there, while resources missing a team label stay unassigned.') + '</p>')) +
+    '<div class="dd-footnote">Synthetic evidence</div>';
+}
+
+function detailContent(type,id,scope,m) {
+  if (type === 'team') return detailTeam(id,scope,m);
+  if (type === 'category') return detailGroup(category(id),m);
+  if (type === 'ownership') return detailOwnership(id,scope,m);
+  const found = detailFind(id);
+  if (!found) return detailTitle('Record unavailable');
+  const {cat,d,a} = found;
+  if (type === 'driver') return detailDriver(cat,d,a,m);
+  if (type === 'action') return detailAction(cat,d,a);
+  if (type === 'evidence') return detailEvidence(cat,d,a,id === a.id,m);
+  return detailTitle('Record unavailable');
+}
+
+function flowChart(w,m){
+  const W=Math.max(245,w),H=W<410?175:200, small=W<410, mid=W<570;
+  const gutter=small?78:mid?94:118;
+  const x0=gutter,x1=W-gutter,gap=17,top=17,totalH=H-2*top-gap;
+  const values=MODEL.categories.map(cat=>{const amount=totals('monthly',m,cat.drivers), assigned=totals('assigned',m,cat.drivers);return {cat,amount,assigned,unknown:amount-assigned}});
+  const total=sum(values.map(v=>v.amount)),left=values.map(v=>v.amount),right=[sum(values.map(v=>v.assigned)),sum(values.map(v=>v.unknown))];
+  const scale=totalH/total;
+  const colors=['#c5a9f1','#8dd7b4'];
+  const starts = arr => [top,top+arr[0]*scale+gap];
+  const sy=starts(left),ty=starts(right),so=[0,0],to=[0,0];
+  function curve(a,b){
+    const c=x1-x0;
+    return `M${x0},${a} C${x0+.46*c},${a} ${x1-.46*c},${b} ${x1},${b}`;
+  }
+  let marks='';
+  values.forEach((v,i)=>{
+    [v.assigned,v.unknown].forEach((n,j)=>{
+      const height=n*scale,a=sy[i]+so[i],b=ty[j]+to[j],c=x1-x0;
+      const p=curve(a,b)+` L${x1},${b+height} C${x1-.46*c},${b+height} ${x0+.46*c},${a+height} ${x0},${a+height} Z`;
+      const details=`${displayCat(v.cat)} · ${j?'Unassigned':'Assigned'} · ${fullMoney(n)} (${pct(n,v.amount)})`;
+      const strands=Math.max(1,Math.floor(height/3));
+      const threads=Array.from({length:strands},(_,t)=>{const f=(t+1)*height/(strands+1);return `<path d="${curve(a+f,b+f)}" fill="none" stroke="${j?colors[i]:'#253f37'}" stroke-opacity="${j?.1:.22}" stroke-width=".75"/>`}).join('');
+      marks+=`<g role="button" tabindex="0" class="ribbon" aria-label="${esc(details)}" data-tip="${esc(details)}" ${openAttr('ownership',j?'unknown':'assigned',v.cat.id)}><title>${esc(details)}</title><path class="base" d="${p}" fill="${colors[i]}" fill-opacity="${j?.39:.94}"/>${j?`<path d="${p}" fill="url(#hatch${i})"/>`:''}${threads}</g>`;
+      so[i]+=height;to[j]+=height;
+    });
+  });
+  function node(i,isRight){
+    const n=isRight?right[i]:left[i],h=n*scale,y=(isRight?ty:sy)[i],x=isRight?x1:x0,xx=isRight?x+10:x-10,anchor=isRight?'start':'end';
+    const label=isRight?(i?'Unassigned':'Assigned'):(i?'Infrastructure':'LLM inference');
+    const typ=isRight?'ownership':'category',id=isRight?(i?'unknown':'assigned'):values[i].cat.id;
+    const value=isRight?pct(n,total):money(n);
+    const ownerShare=isRight?'':pct(values[i].assigned,n)+' assigned';
+    const cy=y+h/2-(isRight?0:7);
+    const aria=label+' · '+fullMoney(n)+' · '+pct(n,total)+' of portfolio';
+    return `<g class="flow-node" role="button" tabindex="0" ${openAttr(typ,id)} aria-label="${esc(aria)}" data-tip="${esc(aria)}"><title>${esc(aria)}</title><rect x="${isRight?x-1:0}" y="${y-1}" width="${gutter+1}" height="${h+2}" fill="transparent"/><rect x="${x-2}" y="${y}" width="4" height="${h}" rx="1" fill="${isRight?(i?'#a2b2a5':'#e2edde'):colors[i]}"/><text x="${xx}" y="${cy-4}" text-anchor="${anchor}" fill="#ebf3e9" style="font:500 ${small?10:mid?11:12}px var(--sans)">${label}</text><text x="${xx}" y="${cy+(small?14:19)}" text-anchor="${anchor}" fill="${isRight?'#f7f7e9':colors[i]}" style="font:500 ${small?17:mid?21:25}px var(--sans);letter-spacing:-.06em">${value}</text>${ownerShare?`<text x="${xx}" y="${cy+(small?28:35)}" text-anchor="${anchor}" fill="#cddbd1" style="font:${small?9:10}px var(--sans)">${ownerShare}</text>`:''}</g>`;
+  }
+  const patterns=colors.map((c,i)=>`<pattern id="hatch${i}" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M-2 2 2 -2 M0 6 6 0 M4 8 8 4" fill="none" stroke="${c}" stroke-width="1" opacity=".8"/></pattern>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Spend allocation by cost category and owner status"><defs>${patterns}<pattern id="chartdots" patternUnits="userSpaceOnUse" width="10" height="10"><circle cx="1" cy="1" r=".65" fill="#b9d1c0" opacity=".24"/></pattern></defs><rect x="${x0}" width="${x1-x0}" height="${H}" fill="url(#chartdots)"/>${marks}${node(0,false)}${node(1,false)}${node(0,true)}${node(1,true)}</svg>`;
+}
+function trendChart(width,m){
+  const w=Math.max(235,width),h=179,l=40,r=13,t=12,b=30,base=h-b,series=MODEL.categories.map(c=>MODEL.months.map((_,i)=>totals('monthly',i,c.drivers)));
+  const max=Math.ceil(Math.max(...series.flat())/100000)*100000, colors=['#7953b0','#107555'];
+  const x=i=>l+(w-l-r)*i/(MODEL.months.length-1),y=v=>base-v/max*(base-t);
+  const gc='#dbe0d5';
+  const grids=Array.from({length:5},(_,i)=>{const n=max*i/4;return `<line x1="${l}" y1="${y(n)}" x2="${w-r}" y2="${y(n)}" stroke="${gc}" stroke-width="1" stroke-dasharray="${i?'2 3':'0'}"/><text class="charttext" text-anchor="end" x="${l-7}" y="${y(n)+4}">${n?'$'+n/1000+'k':'$0'}</text>`}).join('');
+  const paths=series.map((s,j)=>{
+    const pts=s.slice(0,MODEL.actual+1).map((v,i)=>x(i)+','+y(v)).join(' ');
+    const close=MODEL.actual,end=MODEL.pace;
+    const markers=s.map((n,i)=>j===0?`<circle cx="${x(i)}" cy="${y(n)}" r="${i===m?4.5:2.6}" fill="${i===end||i===m?'#fcfbf7':colors[j]}" stroke="${colors[j]}" stroke-width="${i===m?2.6:1.5}"/>`:`<rect x="${x(i)-(i===m?3.6:2.2)}" y="${y(n)-(i===m?3.6:2.2)}" width="${i===m?7.2:4.4}" height="${i===m?7.2:4.4}" rx=".4" fill="${i===end||i===m?'#fcfbf7':colors[j]}" stroke="${colors[j]}" stroke-width="${i===m?2.4:1.4}"/>`).join('');
+    return `<polyline points="${pts}" fill="none" stroke="${colors[j]}" stroke-width="2.6" stroke-linejoin="round"/><path d="M${x(close)},${y(s[close])} L${x(end)},${y(s[end])}" fill="none" stroke="${colors[j]}" stroke-width="2" stroke-dasharray="4 4"/>${markers}`;
+  }).join('');
+  const hits=MODEL.months.map((n,i)=>{
+    const left=i?(x(i-1)+x(i))/2:l-9,right=i<MODEL.pace?(x(i)+x(i+1))/2:w-1,desc=`${monthLabel(i)} · ${displayCat(category('llm'))} ${fullMoney(series[0][i])} · Infrastructure ${fullMoney(series[1][i])}`;
+    return `<g class="trend-hit" data-month="${i}" role="button" tabindex="0" aria-label="${esc(desc)}" aria-pressed="${m===i}"><title>${esc(desc)}</title><rect fill="transparent" x="${left}" y="1" width="${right-left}" height="${h-2}"/><text x="${x(i)}" y="${base+20}" text-anchor="middle" class="charttext" style="${i===m?'font-weight:700;fill:#182c26':''}">${n}</text></g>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${w} ${h}" role="group" aria-label="Monthly spend with a shared zero baseline. Select a month to update the dashboard."><rect x="${x(MODEL.actual)}" y="${t}" width="${x(MODEL.pace)-x(MODEL.actual)}" height="${base-t}" fill="#edf0e6"/>${grids}<line x1="${x(m)}" x2="${x(m)}" y1="${t}" y2="${base}" stroke="#8a9b88" stroke-dasharray="3 3"/>${paths}${hits}</svg>`;
+}
+function renderCharts(){
+  const fs=$('flowsvg'),ts=$('trendsvg');
+  if(!fs||!ts)return;
+  const inner=el=>Math.round(el.clientWidth-parseFloat(getComputedStyle(el).paddingLeft)-parseFloat(getComputedStyle(el).paddingRight));
+  fs.innerHTML=flowChart(inner(fs),state.m);
+  ts.innerHTML=trendChart(inner(ts),state.m);
+}
+function showFlowTip(event){
+  const el=event.target.closest('[data-tip]');
+  if(el&&$('flowread'))$('flowread').textContent=el.dataset.tip;
+}
+document.addEventListener('pointerover',showFlowTip);
+document.addEventListener('focusin',showFlowTip);
+function resetFlowTip(event){
+  if(event.target.closest('[data-tip]')&&!event.relatedTarget?.closest?.('[data-tip]')&&$('flowread'))$('flowread').innerHTML='Select a flow to inspect <b aria-hidden="true">↗</b>';
+}
+document.addEventListener('pointerout',resetFlowTip);
+document.addEventListener('focusout',resetFlowTip);
+let resizeJob;
+window.addEventListener('resize',()=>{cancelAnimationFrame(resizeJob);resizeJob=requestAnimationFrame(renderCharts)});
+update();
+
+</script>
+</body></html>
