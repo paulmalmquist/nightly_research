@@ -7,6 +7,7 @@
 
 ### 2026-12
 
+- 2026-12-16 · [Check the denominator before adding a spend metric](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
 - 2026-12-15 · [Count the work an inspection model hands to a human](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-14 · [Test the path to a blocker before redrawing the desk](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
 - 2026-12-13 · [Find the part that limits Friday’s build](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
