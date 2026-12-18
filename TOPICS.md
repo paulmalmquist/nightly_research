@@ -5,18 +5,18 @@
 Each link opens the original brief. The number identifies the idea within it.
 
 - [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (38)
-- [Analytics and visualization](#analytics-and-visualization) (30)
+- [Analytics and visualization](#analytics-and-visualization) (31)
 - [Applied ML and statistics](#applied-ml-and-statistics) (13)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (29)
-- [Data engineering and architecture](#data-engineering-and-architecture) (36)
+- [Data engineering and architecture](#data-engineering-and-architecture) (37)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (27)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (23)
-- [Manufacturing and quality](#manufacturing-and-quality) (31)
+- [Manufacturing and quality](#manufacturing-and-quality) (32)
 - [Other research](#other-research) (24)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (22)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (23)
 - [Platform reliability and access](#platform-reliability-and-access) (16)
-- [Technical leadership and learning](#technical-leadership-and-learning) (20)
+- [Technical leadership and learning](#technical-leadership-and-learning) (21)
 
 ## Aerospace, telemetry and test
 
@@ -61,6 +61,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-17 · #4 · [Make the exception recognizable with color switched off](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-12 · #1 · [Put the respondents behind the percentage](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-11 · #4 · [Turn one good visual into a reusable style, not a copied report](briefs/2026/Nightly-Research-Suggestions-2026-12-11.md)
 - 2026-12-05 · #2 · [Find Power BI reports that still depend on Q&A](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
@@ -142,6 +143,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-17 · #2 · [Replace one stale BigQuery runbook link](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-16 · #3 · [Keep “below the limit” intact](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
 - 2026-12-15 · #3 · [Check the capital letter in a telemetry unit](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-14 · #4 · [Swap two columns in a harmless SQL example](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
@@ -237,6 +239,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-17 · #1 · [Find the seconds that actually delay the next part](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-15 · #1 · [Count the work an inspection model hands to a human](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-13 · #4 · [Ask what a second lab must demonstrate](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-06 · #2 · [Define “quality-safe restart” for one manufacturing data flow](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
@@ -318,6 +321,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-17 · #3 · [Delay a task on paper and see what moves](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-16 · #1 · [Check the denominator before adding a spend metric](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
 - 2026-12-12 · #3 · [Price the exposed share of a supplier quote](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
 - 2026-12-05 · #3 · [Look for one supplier shared by multiple critical paths](briefs/2026/Nightly-Research-Suggestions-2026-12-05.md)
@@ -362,6 +366,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Technical leadership and learning
 
+- 2026-12-17 · #5 · [Save the reason for one architecture choice](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-13 · #5 · [Remove the last step from one teaching example](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-03 · #1 · [Watch the last mile of one routine request](briefs/2026/Nightly-Research-Suggestions-2026-12-03.md)
 - 2026-11-30 · #4 · [Rehearse a plan’s failure while changes are cheap](briefs/2026/Nightly-Research-Suggestions-2026-11-30.md)
