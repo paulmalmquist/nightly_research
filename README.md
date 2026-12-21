@@ -1,16 +1,16 @@
 # Paul’s research archive
 
-60 nightly briefs with 325 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+61 nightly briefs with 331 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
 
 [Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
 
 ## Latest nightly briefs
 
+- **2026-12-20** · [See which arrivals disappear from a benchmark](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - **2026-12-19** · [Compare the published definitions of one KPI](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - **2026-12-18** · [Price the answer before commissioning the analysis](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - **2026-12-17** · [Find the seconds that actually delay the next part](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - **2026-12-16** · [Check the denominator before adding a spend metric](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
-- **2026-12-15** · [Count the work an inspection model hands to a human](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 
 ## Research reports
 
