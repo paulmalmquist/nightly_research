@@ -4,15 +4,15 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (39)
-- [Analytics and visualization](#analytics-and-visualization) (32)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (40)
+- [Analytics and visualization](#analytics-and-visualization) (33)
 - [Applied ML and statistics](#applied-ml-and-statistics) (13)
-- [Creative technology and citizen science](#creative-technology-and-citizen-science) (31)
-- [Data engineering and architecture](#data-engineering-and-architecture) (39)
+- [Creative technology and citizen science](#creative-technology-and-citizen-science) (32)
+- [Data engineering and architecture](#data-engineering-and-architecture) (40)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (28)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (24)
-- [Manufacturing and quality](#manufacturing-and-quality) (35)
-- [Other research](#other-research) (25)
+- [Manufacturing and quality](#manufacturing-and-quality) (36)
+- [Other research](#other-research) (26)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (25)
 - [Platform reliability and access](#platform-reliability-and-access) (17)
@@ -20,6 +20,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Aerospace, telemetry and test
 
+- 2026-12-21 · #5 · [Use Port Canaveral tides to practice reading residuals](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-19 · #4 · [Look for a restart hidden inside a smooth chart](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-16 · #2 · [Find the planned test condition with no usable run](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
 - 2026-12-14 · #3 · [Look at test errors in the order the measurements happened](briefs/2026/Nightly-Research-Suggestions-2026-12-14.md)
@@ -62,6 +63,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-21 · #2 · [Find out whose survey answers are missing](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-18 · #2 · [Check the year attached to week 53](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - 2026-12-17 · #4 · [Make the exception recognizable with color switched off](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
 - 2026-12-12 · #1 · [Put the respondents behind the percentage](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
@@ -113,6 +115,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Creative technology and citizen science
 
+- 2026-12-21 · #6 · [Cut a percussion tail with the next hit](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-19 · #6 · [Give the backbeat two clap sounds with one MIDI note](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-18 · #5 · [Let the player take a step without moving the camera](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - 2026-12-16 · #6 · [Listen to what one vocal edit took away](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
@@ -147,6 +150,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-21 · #3 · [Account for every rejected CSV row](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-20 · #3 · [Count a large JSON export in the browser](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-18 · #3 · [Find out what a blank lineage view means](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - 2026-12-17 · #2 · [Replace one stale BigQuery runbook link](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
@@ -247,6 +251,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-21 · #1 · [Count an inspection once, even when it covers two orders](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-20 · #2 · [Ask what the instrument can actually distinguish](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-19 · #3 · [Find the inspection labels two people use differently](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-18 · #4 · [Pair one process trace with one inspection image](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
@@ -285,6 +290,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Other research
 
+- 2026-12-21 · #4 · [Check whether a disk requirement stranded a batch job](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-19 · #1 · [Compare the published definitions of one KPI](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-15 · #4 · [Count one bin before revealing the expected quantity](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
 - 2026-12-12 · #2 · [Catch a join that multiplies labor hours](briefs/2026/Nightly-Research-Suggestions-2026-12-12.md)
