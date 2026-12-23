@@ -4,22 +4,23 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (40)
-- [Analytics and visualization](#analytics-and-visualization) (33)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (41)
+- [Analytics and visualization](#analytics-and-visualization) (34)
 - [Applied ML and statistics](#applied-ml-and-statistics) (13)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (32)
 - [Data engineering and architecture](#data-engineering-and-architecture) (40)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (28)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (29)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (24)
 - [Manufacturing and quality](#manufacturing-and-quality) (36)
 - [Other research](#other-research) (26)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (25)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (26)
 - [Platform reliability and access](#platform-reliability-and-access) (17)
-- [Technical leadership and learning](#technical-leadership-and-learning) (23)
+- [Technical leadership and learning](#technical-leadership-and-learning) (24)
 
 ## Aerospace, telemetry and test
 
+- 2026-12-22 · #5 · [Look at a calibration point on the way up and down](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · #5 · [Use Port Canaveral tides to practice reading residuals](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-19 · #4 · [Look for a restart hidden inside a smooth chart](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-16 · #2 · [Find the planned test condition with no usable run](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
@@ -63,6 +64,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-22 · #4 · [Try a weekly summary that costs one query](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · #2 · [Find out whose survey answers are missing](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-18 · #2 · [Check the year attached to week 53](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - 2026-12-17 · #4 · [Make the exception recognizable with color switched off](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
@@ -193,6 +195,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-22 · #2 · [Count GitLab jobs that ran twice for one push](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-19 · #5 · [Decide what an empty edit should do](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-16 · #4 · [Give an engineering calculation an answer you know](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
 - 2026-12-15 · #5 · [Let an unchanged file cost one small response](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
@@ -339,6 +342,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-22 · #3 · [Put the holiday calendar into one promised date](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-20 · #5 · [Pair two jobs before assigning either one](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-19 · #2 · [Check whether two teams need the same spare at the same time](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
 - 2026-12-17 · #3 · [Delay a task on paper and see what moves](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
@@ -387,6 +391,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Technical leadership and learning
 
+- 2026-12-22 · #1 · [Build the checklist from three real handoffs](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-20 · #6 · [Give a backup analyst a checklist they can actually use](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-18 · #1 · [Price the answer before commissioning the analysis](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
 - 2026-12-17 · #5 · [Save the reason for one architecture choice](briefs/2026/Nightly-Research-Suggestions-2026-12-17.md)
