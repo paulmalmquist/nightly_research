@@ -7,6 +7,7 @@
 
 ### 2026-12
 
+- 2026-12-24 · [Test a part substitution in both directions](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · [Follow one empty search to its cause](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-22 · [Build the checklist from three real handoffs](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · [Count an inspection once, even when it covers two orders](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
