@@ -8,13 +8,13 @@ Each link opens the original brief. The number identifies the idea within it.
 - [Analytics and visualization](#analytics-and-visualization) (34)
 - [Applied ML and statistics](#applied-ml-and-statistics) (15)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (34)
-- [Data engineering and architecture](#data-engineering-and-architecture) (42)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (30)
+- [Data engineering and architecture](#data-engineering-and-architecture) (43)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (31)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (25)
-- [Manufacturing and quality](#manufacturing-and-quality) (37)
+- [Manufacturing and quality](#manufacturing-and-quality) (38)
 - [Other research](#other-research) (27)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (27)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (29)
 - [Platform reliability and access](#platform-reliability-and-access) (17)
 - [Technical leadership and learning](#technical-leadership-and-learning) (24)
 
@@ -157,6 +157,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-25 · #5 · [Test when Parquet compression earns its read cost](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-24 · #3 · [Stop new invalid rows while repairing the old ones](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · #3 · [Preserve step order through a warehouse transformation](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-21 · #3 · [Account for every rejected CSV row](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
@@ -202,6 +203,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-25 · #1 · [Let the requester enter the work order once](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #4 · [Trace one slow click before changing the database](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-22 · #2 · [Count GitLab jobs that ran twice for one push](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-19 · #5 · [Decide what an empty edit should do](briefs/2026/Nightly-Research-Suggestions-2026-12-19.md)
@@ -263,6 +265,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-25 · #3 · [Check whether a CAD tolerance is usable as data](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #2 · [Price one defect beyond the scrap line](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-21 · #1 · [Count an inspection once, even when it covers two orders](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-20 · #2 · [Ask what the instrument can actually distinguish](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
@@ -353,6 +356,8 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-25 · #2 · [Find the charge that crossed month-end](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
+- 2026-12-25 · #4 · [Put the transportation share beside the headline](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-24 · #1 · [Test a part substitution in both directions](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-22 · #3 · [Put the holiday calendar into one promised date](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-20 · #5 · [Pair two jobs before assigning either one](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
