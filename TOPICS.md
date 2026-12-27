@@ -6,17 +6,17 @@ Each link opens the original brief. The number identifies the idea within it.
 
 - [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (42)
 - [Analytics and visualization](#analytics-and-visualization) (34)
-- [Applied ML and statistics](#applied-ml-and-statistics) (15)
-- [Creative technology and citizen science](#creative-technology-and-citizen-science) (34)
-- [Data engineering and architecture](#data-engineering-and-architecture) (43)
+- [Applied ML and statistics](#applied-ml-and-statistics) (16)
+- [Creative technology and citizen science](#creative-technology-and-citizen-science) (35)
+- [Data engineering and architecture](#data-engineering-and-architecture) (44)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (31)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (25)
-- [Manufacturing and quality](#manufacturing-and-quality) (38)
+- [Manufacturing and quality](#manufacturing-and-quality) (39)
 - [Other research](#other-research) (27)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (29)
 - [Platform reliability and access](#platform-reliability-and-access) (17)
-- [Technical leadership and learning](#technical-leadership-and-learning) (24)
+- [Technical leadership and learning](#technical-leadership-and-learning) (25)
 
 ## Aerospace, telemetry and test
 
@@ -102,6 +102,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Applied ML and statistics
 
+- 2026-12-26 · #2 · [Ask what a vibration score does on a healthy shift](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-24 · #4 · [Compare the inputs a model actually saw](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · #5 · [Test whether an apparent pilot benefit predates the pilot](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-15 · #2 · [Replay a forecast using what the planner knew that day](briefs/2026/Nightly-Research-Suggestions-2026-12-15.md)
@@ -120,6 +121,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Creative technology and citizen science
 
+- 2026-12-26 · #5 · [Make a gameplay clip identify the build that produced it](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-24 · #6 · [Find out why an important sound disappears](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · #6 · [Try the visor without holding a button](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-21 · #6 · [Cut a percussion tail with the next hit](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
@@ -157,6 +159,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-26 · #3 · [Decide whether touching outages count as one](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-25 · #5 · [Test when Parquet compression earns its read cost](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-24 · #3 · [Stop new invalid rows while repairing the old ones](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · #3 · [Preserve step order through a warehouse transformation](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
@@ -265,6 +268,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-26 · #1 · [Replay a parts pick before moving a bin](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-25 · #3 · [Check whether a CAD tolerance is usable as data](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #2 · [Price one defect beyond the scrap line](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-21 · #1 · [Count an inspection once, even when it covers two orders](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
@@ -408,6 +412,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Technical leadership and learning
 
+- 2026-12-26 · #4 · [Hear the people doing the work before ranking requests](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-22 · #1 · [Build the checklist from three real handoffs](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-20 · #6 · [Give a backup analyst a checklist they can actually use](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-18 · #1 · [Price the answer before commissioning the analysis](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)

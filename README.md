@@ -1,16 +1,16 @@
 # Paul’s research archive
 
-66 nightly briefs with 359 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
+67 nightly briefs with 364 recommendations, plus 17 earlier Paul OS App Scout proposals. Open a brief to read the recommendation, sources and research notes.
 
 [Browse by topic](TOPICS.md) · [Browse every brief by date and series](DATES.md)
 
 ## Latest nightly briefs
 
+- **2026-12-26** · [Replay a parts pick before moving a bin](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - **2026-12-25** · [Let the requester enter the work order once](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - **2026-12-24** · [Test a part substitution in both directions](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - **2026-12-23** · [Follow one empty search to its cause](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - **2026-12-22** · [Build the checklist from three real handoffs](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
-- **2026-12-21** · [Count an inspection once, even when it covers two orders](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 
 ## Research reports
 
