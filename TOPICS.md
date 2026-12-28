@@ -4,22 +4,23 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (42)
-- [Analytics and visualization](#analytics-and-visualization) (34)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (43)
+- [Analytics and visualization](#analytics-and-visualization) (35)
 - [Applied ML and statistics](#applied-ml-and-statistics) (16)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (35)
 - [Data engineering and architecture](#data-engineering-and-architecture) (44)
 - [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (31)
-- [Knowledge and retrieval](#knowledge-and-retrieval) (25)
-- [Manufacturing and quality](#manufacturing-and-quality) (39)
+- [Knowledge and retrieval](#knowledge-and-retrieval) (26)
+- [Manufacturing and quality](#manufacturing-and-quality) (40)
 - [Other research](#other-research) (27)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
-- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (29)
-- [Platform reliability and access](#platform-reliability-and-access) (17)
+- [Planning, supply chain and finance](#planning-supply-chain-and-finance) (30)
+- [Platform reliability and access](#platform-reliability-and-access) (18)
 - [Technical leadership and learning](#technical-leadership-and-learning) (25)
 
 ## Aerospace, telemetry and test
 
+- 2026-12-27 · #1 · [Count the timestamps behind a residual plot](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-24 · #5 · [Check which edition supplied one material property](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-22 · #5 · [Look at a calibration point on the way up and down](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · #5 · [Use Port Canaveral tides to practice reading residuals](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
@@ -65,6 +66,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-27 · #5 · [Put process stages in the order the work happens](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-22 · #4 · [Try a weekly summary that costs one query](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · #2 · [Find out whose survey answers are missing](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
 - 2026-12-18 · #2 · [Check the year attached to week 53](briefs/2026/Nightly-Research-Suggestions-2026-12-18.md)
@@ -240,6 +242,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Knowledge and retrieval
 
+- 2026-12-27 · #4 · [Follow a paper’s correction back to the claim](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-23 · #1 · [Follow one empty search to its cause](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-20 · #4 · [Link a research note to the sentence it uses](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-16 · #5 · [Search for words that occur together](briefs/2026/Nightly-Research-Suggestions-2026-12-16.md)
@@ -268,6 +271,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-27 · #3 · [Keep the instrument reading from before the adjustment](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-26 · #1 · [Replay a parts pick before moving a bin](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-25 · #3 · [Check whether a CAD tolerance is usable as data](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #2 · [Price one defect beyond the scrap line](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
@@ -360,6 +364,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Planning, supply chain and finance
 
+- 2026-12-27 · #2 · [Price both meanings of a volume discount](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-25 · #2 · [Find the charge that crossed month-end](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-25 · #4 · [Put the transportation share beside the headline](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-24 · #1 · [Test a part substitution in both directions](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
@@ -392,6 +397,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Platform reliability and access
 
+- 2026-12-27 · #6 · [Rehearse two writers updating the same file](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-20 · #1 · [See which arrivals disappear from a benchmark](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
 - 2026-12-13 · #6 · [Change when someone reads PostgreSQL release notes](briefs/2026/Nightly-Research-Suggestions-2026-12-13.md)
 - 2026-12-06 · #1 · [Treat the Cloud SQL update as a tiny continuity drill](briefs/2026/Nightly-Research-Suggestions-2026-12-06.md)
