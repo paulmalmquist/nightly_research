@@ -5,13 +5,13 @@
 Each link opens the original brief. The number identifies the idea within it.
 
 - [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (43)
-- [Analytics and visualization](#analytics-and-visualization) (35)
+- [Analytics and visualization](#analytics-and-visualization) (36)
 - [Applied ML and statistics](#applied-ml-and-statistics) (16)
-- [Creative technology and citizen science](#creative-technology-and-citizen-science) (35)
-- [Data engineering and architecture](#data-engineering-and-architecture) (44)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (31)
+- [Creative technology and citizen science](#creative-technology-and-citizen-science) (36)
+- [Data engineering and architecture](#data-engineering-and-architecture) (45)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (32)
 - [Knowledge and retrieval](#knowledge-and-retrieval) (26)
-- [Manufacturing and quality](#manufacturing-and-quality) (40)
+- [Manufacturing and quality](#manufacturing-and-quality) (41)
 - [Other research](#other-research) (27)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
 - [Planning, supply chain and finance](#planning-supply-chain-and-finance) (30)
@@ -66,6 +66,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-28 · #2 · [Give a manufacturing index its respondents back](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-27 · #5 · [Put process stages in the order the work happens](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-22 · #4 · [Try a weekly summary that costs one query](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
 - 2026-12-21 · #2 · [Find out whose survey answers are missing](briefs/2026/Nightly-Research-Suggestions-2026-12-21.md)
@@ -123,6 +124,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Creative technology and citizen science
 
+- 2026-12-28 · #5 · [Set the characters’ size before choosing the finale camera](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-26 · #5 · [Make a gameplay clip identify the build that produced it](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-24 · #6 · [Find out why an important sound disappears](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-23 · #6 · [Try the visor without holding a button](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
@@ -161,6 +163,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-28 · #4 · [Read one key out of a saved stream-processing job](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-26 · #3 · [Decide whether touching outages count as one](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-25 · #5 · [Test when Parquet compression earns its read cost](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-24 · #3 · [Stop new invalid rows while repairing the old ones](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
@@ -208,6 +211,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-28 · #3 · [Find what a slow command loads before it does any work](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-25 · #1 · [Let the requester enter the work order once](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #4 · [Trace one slow click before changing the database](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-22 · #2 · [Count GitLab jobs that ran twice for one push](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
@@ -271,6 +275,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Manufacturing and quality
 
+- 2026-12-28 · #1 · [Put the inspection marks back on the part](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-27 · #3 · [Keep the instrument reading from before the adjustment](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-26 · #1 · [Replay a parts pick before moving a bin](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
 - 2026-12-25 · #3 · [Check whether a CAD tolerance is usable as data](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
