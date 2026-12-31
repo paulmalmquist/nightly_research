@@ -4,13 +4,13 @@
 
 Each link opens the original brief. The number identifies the idea within it.
 
-- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (43)
-- [Analytics and visualization](#analytics-and-visualization) (36)
+- [Aerospace, telemetry and test](#aerospace-telemetry-and-test) (45)
+- [Analytics and visualization](#analytics-and-visualization) (37)
 - [Applied ML and statistics](#applied-ml-and-statistics) (17)
 - [Creative technology and citizen science](#creative-technology-and-citizen-science) (37)
-- [Data engineering and architecture](#data-engineering-and-architecture) (46)
-- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (32)
-- [Knowledge and retrieval](#knowledge-and-retrieval) (26)
+- [Data engineering and architecture](#data-engineering-and-architecture) (47)
+- [Engineering productivity and internal products](#engineering-productivity-and-internal-products) (33)
+- [Knowledge and retrieval](#knowledge-and-retrieval) (27)
 - [Manufacturing and quality](#manufacturing-and-quality) (42)
 - [Other research](#other-research) (27)
 - [Paul OS App Scout](#paul-os-app-scout) (17)
@@ -20,6 +20,8 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Aerospace, telemetry and test
 
+- 2026-12-30 · #2 · [Find the part missing from a maintenance estimate](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
+- 2026-12-30 · #5 · [Check when the instrument was looking](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-27 · #1 · [Count the timestamps behind a residual plot](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-24 · #5 · [Check which edition supplied one material property](briefs/2026/Nightly-Research-Suggestions-2026-12-24.md)
 - 2026-12-22 · #5 · [Look at a calibration point on the way up and down](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
@@ -66,6 +68,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Analytics and visualization
 
+- 2026-12-30 · #6 · [Make a table cell explain its own number](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-28 · #2 · [Give a manufacturing index its respondents back](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-27 · #5 · [Put process stages in the order the work happens](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-22 · #4 · [Try a weekly summary that costs one query](briefs/2026/Nightly-Research-Suggestions-2026-12-22.md)
@@ -165,6 +168,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Data engineering and architecture
 
+- 2026-12-30 · #4 · [Check the supplier count after matching the names](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-29 · #3 · [Give a corrected record two dates](briefs/2026/Nightly-Research-Suggestions-2026-12-29.md)
 - 2026-12-28 · #4 · [Read one key out of a saved stream-processing job](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-26 · #3 · [Decide whether touching outages count as one](briefs/2026/Nightly-Research-Suggestions-2026-12-26.md)
@@ -214,6 +218,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Engineering productivity and internal products
 
+- 2026-12-30 · #3 · [Try the Python package your colleague receives](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-28 · #3 · [Find what a slow command loads before it does any work](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
 - 2026-12-25 · #1 · [Let the requester enter the work order once](briefs/2026/Nightly-Research-Suggestions-2026-12-25.md)
 - 2026-12-23 · #4 · [Trace one slow click before changing the database](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
@@ -249,6 +254,7 @@ Each link opens the original brief. The number identifies the idea within it.
 
 ## Knowledge and retrieval
 
+- 2026-12-30 · #1 · [Read the search results that scored zero by default](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-27 · #4 · [Follow a paper’s correction back to the claim](briefs/2026/Nightly-Research-Suggestions-2026-12-27.md)
 - 2026-12-23 · #1 · [Follow one empty search to its cause](briefs/2026/Nightly-Research-Suggestions-2026-12-23.md)
 - 2026-12-20 · #4 · [Link a research note to the sentence it uses](briefs/2026/Nightly-Research-Suggestions-2026-12-20.md)
