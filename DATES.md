@@ -7,6 +7,7 @@
 
 ### 2026-12
 
+- 2026-12-31 · [Ask what really holds up the milestone](briefs/2026/Nightly-Research-Suggestions-2026-12-31.md)
 - 2026-12-30 · [Read the search results that scored zero by default](briefs/2026/Nightly-Research-Suggestions-2026-12-30.md)
 - 2026-12-29 · [Ask which forecast wins at reorder time](briefs/2026/Nightly-Research-Suggestions-2026-12-29.md)
 - 2026-12-28 · [Put the inspection marks back on the part](briefs/2026/Nightly-Research-Suggestions-2026-12-28.md)
