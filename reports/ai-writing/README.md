@@ -4,18 +4,19 @@
 
 > Edit for the reader’s next decision. Preserve technical terms, quantities, deadlines, tone and uncertainty. Never infer authorship from phrasing.
 >
-> - Lead with the action and reason. Name prerequisites only when explicit. Keep contrasts that correct a misconception or signal a reversal.
-> - When “robust” describes behavior, state the failure and response. Flag missing details. Preserve defined technical terms.
-> - Match claims to the group, denominator and period. Put exclusions before numbers. Compare like units and time windows. Report observed gaps separately from statistical significance. A missed threshold cannot establish equality.
-> - Separate observations, predictions and possible causes. Preserve counts and material objections. A majority alone cannot establish consensus.
-> - Distinguish proposals from requirements. Split independent checks and retain each trigger, deadline and level of obligation.
-> - Name what tests cover and whether they ran or passed. Claim complete coverage only for a verified set. Merge optional sections that repeat a fact.
-> - In reviews, praise specific work and keep fixes conditional when requirements are open. In email, distinguish interest, commitment and approval. Name the choices unless other options are welcome.
+> - Lead with the action and reason. Keep contrasts that correct a misconception. Cut duplicate summaries.
+> - Distinguish proposals from requirements. Split independent checks without losing triggers or obligations. Name only documented approvers.
+> - Match claims to the group, denominator and period. Put relevant exclusions first. Compare like units. Report observed gaps separately from statistical significance. A missed threshold cannot establish equality.
+> - Separate observations, forecasts and possible causes. Pair supplied probabilities with events and cutoffs. Never guess a percentage from “likely.”
+> - Preserve counts and material objections. A majority alone cannot establish consensus.
+> - For “robust” behavior, describe the documented failure and response. Flag missing details. Specify test scope and results. Verify coverage before calling it complete.
+> - In reviews, praise specific work. Keep fixes conditional when requirements are open. In email, distinguish interest, commitment and approval. List choices unless alternatives are welcome.
 >
-> Compare the edit with the original. Restore lost conditions or qualifications. Leave clear sentences alone.
+> Restore any lost conditions or qualifications. Leave clear sentences alone.
 
 ## Reports
 
+- [2027-01-01 · Forecast probabilities and who approved a change](2027-01-01.md)
 - [2026-12-31 · Robust handling, comprehensive coverage and pivotal roles](2026-12-31.md)
 - [2026-12-30 · Statistical significance and minority objections](2026-12-30.md)
 - [2026-12-29 · Email requests and repeated merge request summaries](2026-12-29.md)
