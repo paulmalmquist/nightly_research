@@ -5,6 +5,10 @@
 ## Nightly research
 
 
+### 2027-01
+
+- 2027-01-01 · [Price the days after the file disappears](briefs/2027/Nightly-Research-Suggestions-2027-01-01.md)
+
 ### 2026-12
 
 - 2026-12-31 · [Ask what really holds up the milestone](briefs/2026/Nightly-Research-Suggestions-2026-12-31.md)
